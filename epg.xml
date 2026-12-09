@@ -2555,18 +2555,22 @@
   </channel>
   <channel id="IVC">
     <display-name lang="es">IVC</display-name>
+    <icon src="https://www.reportv.com.ar/buscador/img/Logos/4793481.jpg" />
     <url>http://www.inter.com.ve</url>
   </channel>
   <channel id="MERIDIANO TV">
     <display-name lang="es">Meridiano TV</display-name>
+    <icon src="https://www.reportv.com.ar/buscador/img/Logos/11921697.jpg" />
     <url>http://www.inter.com.ve</url>
   </channel>
   <channel id="SHOWVEN TV">
     <display-name lang="es">Showven TV</display-name>
+    <icon src="https://www.reportv.com.ar/buscador/img/Logos/21746154.jpg" />
     <url>http://www.inter.com.ve</url>
   </channel>
   <channel id="TELEVEN">
     <display-name lang="es">Televen</display-name>
+    <icon src="https://www.reportv.com.ar/buscador/img/Logos/11921479.jpg" />
     <url>http://www.inter.com.ve</url>
   </channel>
   <channel id="TLT">
@@ -65909,52 +65913,57 @@ En Vivo</title>
       <value>Todas las edades</value>
     </rating>
   </programme>
-  <programme start="20261209085500 -0300" stop="20261209125500 -0300" channel="Combate.br">
+  <programme start="20261209160500 -0300" stop="20261209170000 -0300" channel="Combate.br">
     <title lang="pt">Agora na TV</title>
     <category lang="pt">Esporte</category>
     <category lang="pt">Luta</category>
   </programme>
-  <programme start="20261209125500 -0300" stop="20261209165500 -0300" channel="Combate.br">
+  <programme start="20261209170000 -0300" stop="20261209180000 -0300" channel="Combate.br">
     <title lang="pt">Agora na TV</title>
     <category lang="pt">Esporte</category>
     <category lang="pt">Luta</category>
   </programme>
-  <programme start="20261209165500 -0300" stop="20261209205500 -0300" channel="Combate.br">
+  <programme start="20261209180000 -0300" stop="20261209211000 -0300" channel="Combate.br">
     <title lang="pt">Agora na TV</title>
     <category lang="pt">Esporte</category>
     <category lang="pt">Luta</category>
   </programme>
-  <programme start="20261209205500 -0300" stop="20261210005500 -0300" channel="Combate.br">
+  <programme start="20261209211000 -0300" stop="20261209235500 -0300" channel="Combate.br">
     <title lang="pt">Agora na TV</title>
     <category lang="pt">Esporte</category>
     <category lang="pt">Luta</category>
   </programme>
-  <programme start="20261210005500 -0300" stop="20261210045500 -0300" channel="Combate.br">
+  <programme start="20261209235500 -0300" stop="20261210024000 -0300" channel="Combate.br">
     <title lang="pt">Agora na TV</title>
     <category lang="pt">Esporte</category>
     <category lang="pt">Luta</category>
   </programme>
-  <programme start="20261210045500 -0300" stop="20261210085500 -0300" channel="Combate.br">
+  <programme start="20261210024000 -0300" stop="20261210043000 -0300" channel="Combate.br">
     <title lang="pt">Agora na TV</title>
     <category lang="pt">Esporte</category>
     <category lang="pt">Luta</category>
   </programme>
-  <programme start="20261210085500 -0300" stop="20261210125500 -0300" channel="Combate.br">
+  <programme start="20261210043000 -0300" stop="20261210083000 -0300" channel="Combate.br">
     <title lang="pt">Agora na TV</title>
     <category lang="pt">Esporte</category>
     <category lang="pt">Luta</category>
   </programme>
-  <programme start="20261210125500 -0300" stop="20261210165500 -0300" channel="Combate.br">
+  <programme start="20261210083000 -0300" stop="20261210123000 -0300" channel="Combate.br">
     <title lang="pt">Agora na TV</title>
     <category lang="pt">Esporte</category>
     <category lang="pt">Luta</category>
   </programme>
-  <programme start="20261210165500 -0300" stop="20261210205500 -0300" channel="Combate.br">
+  <programme start="20261210123000 -0300" stop="20261210163000 -0300" channel="Combate.br">
     <title lang="pt">Agora na TV</title>
     <category lang="pt">Esporte</category>
     <category lang="pt">Luta</category>
   </programme>
-  <programme start="20261210205500 -0300" stop="20261211005500 -0300" channel="Combate.br">
+  <programme start="20261210163000 -0300" stop="20261210203000 -0300" channel="Combate.br">
+    <title lang="pt">Agora na TV</title>
+    <category lang="pt">Esporte</category>
+    <category lang="pt">Luta</category>
+  </programme>
+  <programme start="20261210203000 -0300" stop="20261211003000 -0300" channel="Combate.br">
     <title lang="pt">Agora na TV</title>
     <category lang="pt">Esporte</category>
     <category lang="pt">Luta</category>
@@ -74229,14 +74238,6 @@ En Vivo</title>
       <value>Todas las edades</value>
     </rating>
   </programme>
-  <programme start="20261209000000 -0500" stop="20261209020000 -0500" channel="CBSSportsNetworkUSA.us">
-    <title lang="en">Inside College Football</title>
-    <desc lang="en">Adam Zucker, Rick Neuheisel and Brian Jones discuss college football news and preview the SEC game of the week.(n)</desc>
-  </programme>
-  <programme start="20261209020000 -0500" stop="20261209040000 -0500" channel="CBSSportsNetworkUSA.us">
-    <title lang="en">PWBA Bowling</title>
-    <desc lang="en">Action from the Professional Women's Bowling Association.(n)</desc>
-  </programme>
   <programme start="20261209040000 -0500" stop="20261209080000 -0500" channel="CBSSportsNetworkUSA.us">
     <title lang="en">Boomer and Gio</title>
     <desc lang="en">CBS Sports Network simulcasts WFAN's "Boomer and Gio." Former NFL MVP Boomer Esiason and longtime radio personality Gregg Giannotti tackle the latest sports news and headlines.(n)</desc>
@@ -74445,14 +74446,6 @@ En Vivo</title>
     <title lang="en">The Association</title>
     <desc lang="en">"The Association" celebrates the game, players and the culture of the NBA; informing and entertaining viewers with league news, analysis and storylines; guiding fans to the action across the league in real time.(n)</desc>
   </programme>
-  <programme start="20261209010000 -0500" stop="20261209033000 -0500" channel="TennisChannel.us">
-    <title lang="en">Doha-WTA ENCORE: 2026 WTA Doha Quarterfinal 'Victoria Mboko; Elena Rybakina'</title>
-    <desc lang="en">No details are there for this program.(n)</desc>
-  </programme>
-  <programme start="20261209033000 -0500" stop="20261209040000 -0500" channel="TennisChannel.us">
-    <title lang="en">The Return of Holger Rune</title>
-    <desc lang="en">After tearing his Achilles in October 2025, Holger Rune embarked on a nearly year-long recovery to return to playing shape and compete at tennis' highest levels.(n)</desc>
-  </programme>
   <programme start="20261209040000 -0500" stop="20261209060000 -0500" channel="TennisChannel.us">
     <title lang="en">Washington D.C.-ATP ENCORE: 2026 Singles Final</title>
     <desc lang="en">Taylor Fritz vs. Rafael Jodar.(n)</desc>
@@ -74498,8 +74491,13 @@ En Vivo</title>
     <title lang="es">Sports WomanEpisodio 7 (?)</title>
   </programme>
   <programme start="20261209020000 -0400" stop="20261209050000 -0400" channel="BYM SPORTS">
-    <title lang="es">WBC (?)</title>
+    <title lang="es">WBC</title>
+    <desc lang="es">Disfruta las emociones de la sexta edición del Clásico Mundial de Béisbol organizada por la MLB, que se desarrollará en Estados Unidos, Japón y Puerto Rico.(n)</desc>
+    <date>2026</date>
     <category lang="es">Béisbol</category>
+    <category lang="es">Deportes</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1990139320.jpg" />
+    <country lang="es">EE. UU.</country>
   </programme>
   <programme start="20261209050000 -0400" stop="20261209060000 -0400" channel="BYM SPORTS">
     <title lang="es">Total Combat Presents (?)</title>
@@ -74514,8 +74512,17 @@ En Vivo</title>
     <category lang="es">Deportivo</category>
   </programme>
   <programme start="20261209070000 -0400" stop="20261209080000 -0400" channel="BYM SPORTS">
-    <title lang="es">Deportes con todo (?)</title>
+    <title lang="es">Deportes con todo</title>
+    <desc lang="es">Un programa que aborda los hechos más destacados de la agenda deportiva en Venezuela. A través del espacio, los amantes de las distintas disciplinas podrán infomarse al completo sobre eventos, partidos, competencias, jugadas y más.(n)</desc>
+    <credits>
+      <actor>Giancarlo Figliulo</actor>
+      <actor>Maria Cristina Santoro</actor>
+    </credits>
+    <date>2021</date>
     <category lang="es">Periodístico</category>
+    <category lang="es">Deportes</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/40843153.jpg" />
+    <country lang="es">Venezuela</country>
   </programme>
   <programme start="20261209080000 -0400" stop="20261209083000 -0400" channel="BYM SPORTS">
     <title lang="es">Juego cerrado (?)</title>
@@ -74526,12 +74533,26 @@ En Vivo</title>
     <category lang="es">Béisbol</category>
   </programme>
   <programme start="20261209120000 -0400" stop="20261209130000 -0400" channel="BYM SPORTS">
-    <title lang="es">Deportes con todo (?)</title>
+    <title lang="es">Deportes con todo</title>
+    <desc lang="es">Un programa que aborda los hechos más destacados de la agenda deportiva en Venezuela. A través del espacio, los amantes de las distintas disciplinas podrán infomarse al completo sobre eventos, partidos, competencias, jugadas y más.(n)</desc>
+    <credits>
+      <actor>Giancarlo Figliulo</actor>
+      <actor>Maria Cristina Santoro</actor>
+    </credits>
+    <date>2021</date>
     <category lang="es">Periodístico</category>
+    <category lang="es">Deportes</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/40843153.jpg" />
+    <country lang="es">Venezuela</country>
   </programme>
   <programme start="20261209130000 -0400" stop="20261209133000 -0400" channel="BYM SPORTS">
-    <title lang="es">Béisbol y más (?)</title>
+    <title lang="es">Béisbol y más</title>
+    <desc lang="es">Un programa de análisis sobre lo más destacado del mundo del béisbol en Venezuela. Junto a John Carrillo, los amantes del deporte podrán informarse sobre competencias, partidos y la actuación de los beisbolistas más destacados.(n)</desc>
+    <date>2000</date>
     <category lang="es">Béisbol</category>
+    <category lang="es">Deportes</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/36743607.jpg" />
+    <country lang="es">Venezuela</country>
   </programme>
   <programme start="20261209133000 -0400" stop="20261209143000 -0400" channel="BYM SPORTS">
     <title lang="es">Los nuestros son los campeones (?)</title>
@@ -74550,8 +74571,13 @@ En Vivo</title>
     <category lang="es">Fútbol</category>
   </programme>
   <programme start="20261209160000 -0400" stop="20261209163000 -0400" channel="BYM SPORTS">
-    <title lang="es">Béisbol y más (?)</title>
+    <title lang="es">Béisbol y más</title>
+    <desc lang="es">Un programa de análisis sobre lo más destacado del mundo del béisbol en Venezuela. Junto a John Carrillo, los amantes del deporte podrán informarse sobre competencias, partidos y la actuación de los beisbolistas más destacados.(n)</desc>
+    <date>2000</date>
     <category lang="es">Béisbol</category>
+    <category lang="es">Deportes</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/36743607.jpg" />
+    <country lang="es">Venezuela</country>
   </programme>
   <programme start="20261209163000 -0400" stop="20261209170000 -0400" channel="BYM SPORTS">
     <title lang="es">Sports Woman (?)</title>
@@ -74570,8 +74596,13 @@ En Vivo</title>
     <category lang="es">Deportivo</category>
   </programme>
   <programme start="20261209183000 -0400" stop="20261209220000 -0400" channel="BYM SPORTS">
-    <title lang="es">LVBP (?)</title>
+    <title lang="es">LVBP</title>
+    <desc lang="es">Disfruta los partidos disputados en el marco de la Liga Venezolana de Béisbol Profesional. El campeón del torneo representará a Venezuela en la Serie del Caribe 2027, mientras que el subcampeón participará en la Serie de las Américas 2027.(n)</desc>
+    <date>2026</date>
     <category lang="es">Béisbol</category>
+    <category lang="es">Deportes</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1996205073.jpg" />
+    <country lang="es">Venezuela</country>
   </programme>
   <programme start="20261209220000 -0400" stop="20261209230000 -0400" channel="BYM SPORTS">
     <title lang="es">Juego cerrado (?)</title>
@@ -74618,8 +74649,17 @@ En Vivo</title>
     <category lang="es">Deportivo</category>
   </programme>
   <programme start="20261210070000 -0400" stop="20261210080000 -0400" channel="BYM SPORTS">
-    <title lang="es">Deportes con todo (?)</title>
+    <title lang="es">Deportes con todo</title>
+    <desc lang="es">Un programa que aborda los hechos más destacados de la agenda deportiva en Venezuela. A través del espacio, los amantes de las distintas disciplinas podrán infomarse al completo sobre eventos, partidos, competencias, jugadas y más.(n)</desc>
+    <credits>
+      <actor>Giancarlo Figliulo</actor>
+      <actor>Maria Cristina Santoro</actor>
+    </credits>
+    <date>2021</date>
     <category lang="es">Periodístico</category>
+    <category lang="es">Deportes</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/40843153.jpg" />
+    <country lang="es">Venezuela</country>
   </programme>
   <programme start="20261210080000 -0400" stop="20261210083000 -0400" channel="BYM SPORTS">
     <title lang="es">Juego cerrado (?)</title>
@@ -74630,8 +74670,17 @@ En Vivo</title>
     <category lang="es">Béisbol</category>
   </programme>
   <programme start="20261210120000 -0400" stop="20261210130000 -0400" channel="BYM SPORTS">
-    <title lang="es">Deportes con todo (?)</title>
+    <title lang="es">Deportes con todo</title>
+    <desc lang="es">Un programa que aborda los hechos más destacados de la agenda deportiva en Venezuela. A través del espacio, los amantes de las distintas disciplinas podrán infomarse al completo sobre eventos, partidos, competencias, jugadas y más.(n)</desc>
+    <credits>
+      <actor>Giancarlo Figliulo</actor>
+      <actor>Maria Cristina Santoro</actor>
+    </credits>
+    <date>2021</date>
     <category lang="es">Periodístico</category>
+    <category lang="es">Deportes</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/40843153.jpg" />
+    <country lang="es">Venezuela</country>
   </programme>
   <programme start="20261210130000 -0400" stop="20261210133000 -0400" channel="BYM SPORTS">
     <title lang="es">Fútbol y más (?)</title>
@@ -127862,14 +127911,6 @@ Repetición</title>
     <category lang="es">Actualidad</category>
     <icon src="https://e01-elmundo.uecdn.es/television/programacion-tv/img/v2/programas/ed/31369197.png" />
   </programme>
-  <programme start="20261209010000 -0500" stop="20261209025500 -0500" channel="BBCWorldNews.us">
-    <title lang="en">BBC News</title>
-    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.(n)</desc>
-  </programme>
-  <programme start="20261209025500 -0500" stop="20261209030000 -0500" channel="BBCWorldNews.us">
-    <title lang="en">Tech Now</title>
-    <desc lang="en">Alasdair Keane visits Schiphol Airport to see how self-driving vehicles are being trialled; Nick Kwek is at the Imperial War Museum in London to hear how survivor stories are brought to life.(n)</desc>
-  </programme>
   <programme start="20261209030000 -0500" stop="20261209043000 -0500" channel="BBCWorldNews.us">
     <title lang="en">BBC News</title>
     <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.(n)</desc>
@@ -128197,18 +128238,6 @@ Repetición</title>
   <programme start="20261210214500 -0500" stop="20261210220000 -0500" channel="BBCWorldNews.us">
     <title lang="en">BBC Sport</title>
     <desc lang="en">Coverage, commentary highlights and more from the world's biggest sporting events.(n)</desc>
-  </programme>
-  <programme start="20261209010000 -0500" stop="20261209020000 -0500" channel="FoxNewsChannel.us">
-    <title lang="en">Gutfeld!</title>
-    <desc lang="en">Greg Gutfeld looks at the news of the day through a satiric lens fused with pop culture and features his takes on the day's headlines.(n)</desc>
-  </programme>
-  <programme start="20261209020000 -0500" stop="20261209030000 -0500" channel="FoxNewsChannel.us">
-    <title lang="en">Fox News at Night</title>
-    <desc lang="en">Hard news and analysis of compelling stories from Washington, D.C., and across the country; journalists provide viewers with must-see information and consequential news.(n)</desc>
-  </programme>
-  <programme start="20261209030000 -0500" stop="20261209040000 -0500" channel="FoxNewsChannel.us">
-    <title lang="en">FOX &amp; Friends First</title>
-    <desc lang="en">Hosts Todd Piro and Carley Shimkus present all the headlines viewers may have missed overnight, along with a preview of upcoming news events.(n)</desc>
   </programme>
   <programme start="20261209040000 -0500" stop="20261209070000 -0500" channel="FoxNewsChannel.us">
     <title lang="en">FOX and Friends</title>
@@ -162087,13 +162116,26 @@ En Vivo</title>
   </programme>
   <programme start="20261209223000 -0600" stop="20261209231000 -0600" channel="ImagenTv.mx">
     <title lang="es">Imagen noticias</title>
-    <desc lang="es">No hay información disponible.(n)</desc>
+    <desc lang="es">Nacho Lozano presenta un noticiero para quienes ya saben lo que ocurrió en el día, pero quieren valorar los acontecimientos, cuestionarlos y debatirlos.(n)</desc>
+    <credits>
+      <actor>Nacho Lozano</actor>
+    </credits>
+    <date>2000</date>
     <category lang="es">Noticiero</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/9881259.jpg" />
+    <country lang="es">México</country>
   </programme>
   <programme start="20261209231000 -0600" stop="20261209234000 -0600" channel="ImagenTv.mx">
     <title lang="es">¡Qué importa!</title>
-    <desc lang="es">No hay información disponible.(n)</desc>
+    <desc lang="es">Entretenido espacio que ofrece las mejores noticias de la jornada de una manera divertida y promete llevar a la audiencia a terminar el día feliz, bien informado o traumado.(n)</desc>
+    <credits>
+      <actor>Eduardo Videgaray</actor>
+      <actor>José Ramón San Cristóbal</actor>
+    </credits>
+    <date>2000</date>
     <category lang="es">Noticiero</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/12451813.jpg" />
+    <country lang="es">México</country>
   </programme>
   <programme start="20261209234000 -0600" stop="20261210000000 -0600" channel="ImagenTv.mx">
     <title lang="es">Farmacias similares</title>
@@ -177269,7 +177311,7 @@ En Vivo</title>
     <title lang="es">Somos música (?)</title>
   </programme>
   <programme start="20261209003000 -0400" stop="20261209010000 -0400" channel="CANAL I">
-    <title lang="es">Somos música (?)</title>
+    <title lang="es">Somos música - Venezuela (?)</title>
   </programme>
   <programme start="20261209010000 -0400" stop="20261209013000 -0400" channel="CANAL I">
     <title lang="es">Desde Maracaibo (?)</title>
@@ -177323,7 +177365,7 @@ En Vivo</title>
     <category lang="es">Noticiero</category>
   </programme>
   <programme start="20261209130000 -0400" stop="20261209133000 -0400" channel="CANAL I">
-    <title lang="es">Entrevista I noticias (?)</title>
+    <title lang="es">Entrevista I Noticias (?)</title>
     <category lang="es">Entrevista</category>
   </programme>
   <programme start="20261209133000 -0400" stop="20261209140000 -0400" channel="CANAL I">
@@ -177331,15 +177373,15 @@ En Vivo</title>
     <category lang="es">Automovilismo</category>
   </programme>
   <programme start="20261209140000 -0400" stop="20261209143000 -0400" channel="CANAL I">
-    <title lang="es">Fórmula I (?)</title>
-    <category lang="es">Automovilismo</category>
+    <title lang="es">Grand Slam (?)</title>
+    <category lang="es">Deportivo</category>
   </programme>
   <programme start="20261209143000 -0400" stop="20261209150000 -0400" channel="CANAL I">
     <title lang="es">Estilo saludable (?)</title>
     <category lang="es">Salud</category>
   </programme>
   <programme start="20261209150000 -0400" stop="20261209160000 -0400" channel="CANAL I">
-    <title lang="es">I Videos TV (?)</title>
+    <title lang="es">I Videos (?)</title>
     <category lang="es">Musical</category>
   </programme>
   <programme start="20261209160000 -0400" stop="20261209163000 -0400" channel="CANAL I">
@@ -177347,32 +177389,41 @@ En Vivo</title>
     <category lang="es">Variedades</category>
   </programme>
   <programme start="20261209163000 -0400" stop="20261209170000 -0400" channel="CANAL I">
-    <title lang="es">Somos música (?)</title>
+    <title lang="es">Somos música - Venezuela (?)</title>
     <category lang="es">Musical</category>
   </programme>
   <programme start="20261209170000 -0400" stop="20261209180000 -0400" channel="CANAL I">
-    <title lang="es">La hora de los tiburones (?)</title>
-    <category lang="es">Béisbol</category>
+    <title lang="es">Resumen deportivo (?)</title>
+    <category lang="es">Deportivo</category>
   </programme>
-  <programme start="20261209180000 -0400" stop="20261209190000 -0400" channel="CANAL I">
-    <title lang="es">Zona I (?)</title>
-    <category lang="es">Magazine</category>
+  <programme start="20261209180000 -0400" stop="20261209183000 -0400" channel="CANAL I">
+    <title lang="es">Básket Report (?)</title>
+    <category lang="es">Básquet</category>
   </programme>
-  <programme start="20261209190000 -0400" stop="20261209193000 -0400" channel="CANAL I">
+  <programme start="20261209183000 -0400" stop="20261209190000 -0400" channel="CANAL I">
     <title lang="es">Somos música (?)</title>
     <category lang="es">Musical</category>
   </programme>
-  <programme start="20261209193000 -0400" stop="20261209203000 -0400" channel="CANAL I">
+  <programme start="20261209190000 -0400" stop="20261209203000 -0400" channel="CANAL I">
+    <title lang="es">Liga Superior de Baloncesto 2026 (?)</title>
+    <category lang="es">Básquet</category>
+  </programme>
+  <programme start="20261209203000 -0400" stop="20261209210000 -0400" channel="CANAL I">
+    <title lang="es">Somos música</title>
+    <desc lang="es">Disfruta la mejor música en este segmento especial, el cual te presenta una lista de reproducción con los temas más populares del momento en una gran variedad de géneros, así como también algunos clásicos.(n)</desc>
+    <date>2000</date>
+    <category lang="es">Musical</category>
+    <category lang="es">Musicales</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/3686117.jpg" />
+    <country lang="es">Venezuela</country>
+  </programme>
+  <programme start="20261209210000 -0400" stop="20261209220000 -0400" channel="CANAL I">
     <title lang="es">Con el mazo dando (?)</title>
     <category lang="es">Político</category>
   </programme>
-  <programme start="20261209203000 -0400" stop="20261209213000 -0400" channel="CANAL I">
-    <title lang="es">Una noche tan linda con Osmel (?)</title>
-    <category lang="es">Reality Show</category>
-  </programme>
-  <programme start="20261209213000 -0400" stop="20261209223000 -0400" channel="CANAL I">
-    <title lang="es">Resumen deportivo (?)</title>
-    <category lang="es">Deportivo</category>
+  <programme start="20261209220000 -0400" stop="20261209223000 -0400" channel="CANAL I">
+    <title lang="es">Rugen los motores (?)</title>
+    <category lang="es">Automovilismo</category>
   </programme>
   <programme start="20261209223000 -0400" stop="20261210000000 -0400" channel="CANAL I">
     <title lang="es">El Curubito (?)</title>
@@ -177402,17 +177453,9 @@ En Vivo</title>
     <title lang="es">Zona I (?)</title>
     <category lang="es">Magazine</category>
   </programme>
-  <programme start="20261210033000 -0400" stop="20261210040000 -0400" channel="CANAL I">
-    <title lang="es">Voces del mas allá (?)</title>
-    <category lang="es">Interés general</category>
-  </programme>
-  <programme start="20261210040000 -0400" stop="20261210043000 -0400" channel="CANAL I">
-    <title lang="es">Grand Slam (?)</title>
-    <category lang="es">Deportivo</category>
-  </programme>
-  <programme start="20261210043000 -0400" stop="20261210050000 -0400" channel="CANAL I">
-    <title lang="es">Rugen los motores (?)</title>
-    <category lang="es">Automovilismo</category>
+  <programme start="20261210033000 -0400" stop="20261210050000 -0400" channel="CANAL I">
+    <title lang="es">El Curubito (?)</title>
+    <category lang="es">Fútbol</category>
   </programme>
   <programme start="20261210050000 -0400" stop="20261210060000 -0400" channel="CANAL I">
     <title lang="es">Resumen deportivo (?)</title>
@@ -177447,7 +177490,7 @@ En Vivo</title>
     <category lang="es">Noticiero</category>
   </programme>
   <programme start="20261210130000 -0400" stop="20261210133000 -0400" channel="CANAL I">
-    <title lang="es">Entrevista I noticias (?)</title>
+    <title lang="es">Entrevista I Noticias (?)</title>
     <category lang="es">Entrevista</category>
   </programme>
   <programme start="20261210133000 -0400" stop="20261210140000 -0400" channel="CANAL I">
@@ -177455,15 +177498,15 @@ En Vivo</title>
     <category lang="es">Deportivo</category>
   </programme>
   <programme start="20261210140000 -0400" stop="20261210143000 -0400" channel="CANAL I">
-    <title lang="es">Vengolf (?)</title>
-    <category lang="es">Golf</category>
+    <title lang="es">Fórmula I (?)</title>
+    <category lang="es">Automovilismo</category>
   </programme>
   <programme start="20261210143000 -0400" stop="20261210150000 -0400" channel="CANAL I">
     <title lang="es">Desde Maracaibo (?)</title>
     <category lang="es">Interés general</category>
   </programme>
   <programme start="20261210150000 -0400" stop="20261210160000 -0400" channel="CANAL I">
-    <title lang="es">I Videos TV (?)</title>
+    <title lang="es">I Videos (?)</title>
     <category lang="es">Musical</category>
   </programme>
   <programme start="20261210160000 -0400" stop="20261210163000 -0400" channel="CANAL I">
@@ -177471,32 +177514,37 @@ En Vivo</title>
     <category lang="es">Variedades</category>
   </programme>
   <programme start="20261210163000 -0400" stop="20261210170000 -0400" channel="CANAL I">
-    <title lang="es">Somos música (?)</title>
+    <title lang="es">Somos música</title>
+    <desc lang="es">Disfruta la mejor música en este segmento especial, el cual te presenta una lista de reproducción con los temas más populares del momento en una gran variedad de géneros, así como también algunos clásicos.(n)</desc>
+    <date>2000</date>
     <category lang="es">Musical</category>
+    <category lang="es">Musicales</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/3686117.jpg" />
+    <country lang="es">Venezuela</country>
   </programme>
   <programme start="20261210170000 -0400" stop="20261210180000 -0400" channel="CANAL I">
     <title lang="es">Resumen deportivo (?)</title>
     <category lang="es">Deportivo</category>
   </programme>
-  <programme start="20261210180000 -0400" stop="20261210190000 -0400" channel="CANAL I">
-    <title lang="es">Zona I (?)</title>
-    <category lang="es">Magazine</category>
+  <programme start="20261210180000 -0400" stop="20261210183000 -0400" channel="CANAL I">
+    <title lang="es">Rugen los motores (?)</title>
+    <category lang="es">Automovilismo</category>
   </programme>
-  <programme start="20261210190000 -0400" stop="20261210193000 -0400" channel="CANAL I">
-    <title lang="es">La ruta gastronomica (?)</title>
-    <category lang="es">Cocina</category>
+  <programme start="20261210183000 -0400" stop="20261210190000 -0400" channel="CANAL I">
+    <title lang="es">Somos música (?)</title>
+    <category lang="es">Musical</category>
   </programme>
-  <programme start="20261210193000 -0400" stop="20261210203000 -0400" channel="CANAL I">
-    <title lang="es">Una noche tan linda con Osmel (?)</title>
-    <category lang="es">Reality Show</category>
+  <programme start="20261210190000 -0400" stop="20261210203000 -0400" channel="CANAL I">
+    <title lang="es">Liga Superior de Baloncesto 2026 (?)</title>
+    <category lang="es">Básquet</category>
   </programme>
   <programme start="20261210203000 -0400" stop="20261210210000 -0400" channel="CANAL I">
-    <title lang="es">Grand Slam (?)</title>
-    <category lang="es">Deportivo</category>
+    <title lang="es">Somos música (?)</title>
+    <category lang="es">Musical</category>
   </programme>
   <programme start="20261210210000 -0400" stop="20261210213000 -0400" channel="CANAL I">
-    <title lang="es">Fórmula I (?)</title>
-    <category lang="es">Automovilismo</category>
+    <title lang="es">Vengolf (?)</title>
+    <category lang="es">Golf</category>
   </programme>
   <programme start="20261210213000 -0400" stop="20261210223000 -0400" channel="CANAL I">
     <title lang="es">Resumen deportivo (?)</title>
@@ -177535,24 +177583,50 @@ En Vivo</title>
     <category lang="es">Magazine</category>
   </programme>
   <programme start="20261209033000 -0400" stop="20261209040000 -0400" channel="GLOBOVISION">
-    <title lang="es">Reporte estelar (?)</title>
+    <title lang="es">Reporte estelar</title>
+    <desc lang="es">Espacio que presenta diversos temas del día a día que se relacionan con el ciudadano venezolano. Es un espacio que realiza un análisis minucioso de la noticia, vista, desde todas sus plataformas.(n)</desc>
+    <credits>
+      <actor>Delvalle Canelón</actor>
+    </credits>
+    <date>2000</date>
     <category lang="es">Noticiero</category>
+    <category lang="es">Noticias</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/16222078.jpg" />
+    <country lang="es">Venezuela</country>
   </programme>
   <programme start="20261209040000 -0400" stop="20261209050000 -0400" channel="GLOBOVISION">
     <title lang="es">Kicosis (?)</title>
     <category lang="es">Periodístico</category>
   </programme>
   <programme start="20261209050000 -0400" stop="20261209060000 -0400" channel="GLOBOVISION">
-    <title lang="es">Noticias Globovisión Estelar (?)</title>
+    <title lang="es">Noticias Globovisión Estelar</title>
+    <desc lang="es">Otra perspectiva del acontecer diario es presentada por Globovisión, ofreciéndole a Usted un complemento que le permitirá obtener una visión aún más amplia de la noticia.(n)</desc>
+    <credits>
+      <actor>Franzi's Torrealba</actor>
+    </credits>
+    <date>2000</date>
     <category lang="es">Noticiero</category>
+    <category lang="es">Noticias</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/14047661.jpg" />
+    <country lang="es">Venezuela</country>
   </programme>
   <programme start="20261209060000 -0400" stop="20261209060400 -0400" channel="GLOBOVISION">
     <title lang="es">Himno Nacional (?)</title>
     <category lang="es">Cultural</category>
   </programme>
   <programme start="20261209060400 -0400" stop="20261209083000 -0400" channel="GLOBOVISION">
-    <title lang="es">Primera página (?)</title>
+    <title lang="es">Primera página</title>
+    <desc lang="es">Programa informativo de gran relevancia durante las mañanas. Ofrece las noticias que serán comentadas a lo largo del día, en cuanto a lo nacional, internacional, deportes, farándula y opinión.(n)</desc>
+    <credits>
+      <actor>Aymara Lorenzo</actor>
+      <actor>José Vicente Antonetti</actor>
+      <actor>Roberto Giusti</actor>
+    </credits>
+    <date>2000</date>
     <category lang="es">Noticiero</category>
+    <category lang="es">Noticias</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/16921567.jpg" />
+    <country lang="es">Venezuela</country>
   </programme>
   <programme start="20261209083000 -0400" stop="20261209093000 -0400" channel="GLOBOVISION">
     <title lang="es">El solidario GV (?)</title>
@@ -177567,12 +177641,25 @@ En Vivo</title>
     <category lang="es">Interés general</category>
   </programme>
   <programme start="20261209113000 -0400" stop="20261209120000 -0400" channel="GLOBOVISION">
-    <title lang="es">Noticias Globovisión - Internacionales (?)</title>
+    <title lang="es">Noticias Globovisión</title>
+    <desc lang="es">Un espacio de informativo, responsable veraz e imparcial.(n)</desc>
+    <date>2000</date>
     <category lang="es">Noticiero</category>
+    <category lang="es">Noticias</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/14047181.jpg" />
+    <country lang="es">Venezuela</country>
   </programme>
   <programme start="20261209120000 -0400" stop="20261209130000 -0400" channel="GLOBOVISION">
-    <title lang="es">Noticias Globovisión (?)</title>
+    <title lang="es">Noticias Globovisión</title>
+    <desc lang="es">Otra perspectiva del acontecer diario es presentada por Globovisión, ofreciéndole a Usted un complemento que le permitirá obtener una visión aún más amplia de la noticia.(n)</desc>
+    <credits>
+      <actor>Franzi's Torrealba</actor>
+    </credits>
+    <date>2000</date>
     <category lang="es">Noticiero</category>
+    <category lang="es">Noticias</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/14047661.jpg" />
+    <country lang="es">Venezuela</country>
   </programme>
   <programme start="20261209130000 -0400" stop="20261209140000 -0400" channel="GLOBOVISION">
     <title lang="es">Kicosis (?)</title>
@@ -177583,16 +177670,29 @@ En Vivo</title>
     <category lang="es">Periodístico</category>
   </programme>
   <programme start="20261209150000 -0400" stop="20261209153000 -0400" channel="GLOBOVISION">
-    <title lang="es">Noticias Globovisión - Regiones (?)</title>
+    <title lang="es">Noticias Globovisión</title>
+    <desc lang="es">Información con especial énfasis en la realidad venezolana, lo que caracteriza a la sociedad, sus modos de vida y sus derechos humanos, su geografía, la vida cultural, deportiva, académica, política, religiosa y cultural.(n)</desc>
+    <date>2000</date>
     <category lang="es">Noticiero</category>
+    <category lang="es">Noticias</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/14060490.jpg" />
+    <country lang="es">Venezuela</country>
   </programme>
   <programme start="20261209153000 -0400" stop="20261209160000 -0400" channel="GLOBOVISION">
     <title lang="es">Noticias Globovisión - Economía (?)</title>
     <category lang="es">Economía</category>
   </programme>
   <programme start="20261209160000 -0400" stop="20261209163000 -0400" channel="GLOBOVISION">
-    <title lang="es">Noticias Globovisión - Salud (?)</title>
+    <title lang="es">Noticias Globovisión</title>
+    <desc lang="es">Espacio dedicado en su totalidad a la cobertura actualizada del mundo de la salud y los avances que en esta área marcan tendencia en Venezuela y el Mundo. Un espacio de media hora diaria donde la vida saludable es el centro de atención.(n)</desc>
+    <credits>
+      <actor>Daniela Salas</actor>
+    </credits>
+    <date>2000</date>
     <category lang="es">Salud</category>
+    <category lang="es">Noticias</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/14064190.jpg" />
+    <country lang="es">Venezuela</country>
   </programme>
   <programme start="20261209163000 -0400" stop="20261209170000 -0400" channel="GLOBOVISION">
     <title lang="es">Noticias Globovisión - Deportes (?)</title>
@@ -177623,16 +177723,40 @@ En Vivo</title>
     <category lang="es">Entrevista</category>
   </programme>
   <programme start="20261209203000 -0400" stop="20261209210000 -0400" channel="GLOBOVISION">
-    <title lang="es">Reporte estelar (?)</title>
+    <title lang="es">Reporte estelar</title>
+    <desc lang="es">Espacio que presenta diversos temas del día a día que se relacionan con el ciudadano venezolano. Es un espacio que realiza un análisis minucioso de la noticia, vista, desde todas sus plataformas.(n)</desc>
+    <credits>
+      <actor>Delvalle Canelón</actor>
+    </credits>
+    <date>2000</date>
     <category lang="es">Noticiero</category>
+    <category lang="es">Noticias</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/16222078.jpg" />
+    <country lang="es">Venezuela</country>
   </programme>
   <programme start="20261209210000 -0400" stop="20261209220000 -0400" channel="GLOBOVISION">
-    <title lang="es">Noticias Globovisión Estelar (?)</title>
+    <title lang="es">Noticias Globovisión Estelar</title>
+    <desc lang="es">Otra perspectiva del acontecer diario es presentada por Globovisión, ofreciéndole a Usted un complemento que le permitirá obtener una visión aún más amplia de la noticia.(n)</desc>
+    <credits>
+      <actor>Franzi's Torrealba</actor>
+    </credits>
+    <date>2000</date>
     <category lang="es">Noticiero</category>
+    <category lang="es">Noticias</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/14047661.jpg" />
+    <country lang="es">Venezuela</country>
   </programme>
   <programme start="20261209220000 -0400" stop="20261209230000 -0400" channel="GLOBOVISION">
-    <title lang="es">Esta noche (?)</title>
+    <title lang="es">Esta noche</title>
+    <desc lang="es">Leonardo Villalobos conduce un late night show que combina segmentos informativos, humor e historias. A través del espacio, el público no solo se divierte sino que se informa sobre economía, salud y temas de interés.(n)</desc>
+    <credits>
+      <actor>Leonardo Villalobos</actor>
+    </credits>
+    <date>2026</date>
     <category lang="es">Interés general</category>
+    <category lang="es">Variedades</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1995668451.jpg" />
+    <country lang="es">Venezuela</country>
   </programme>
   <programme start="20261209230000 -0400" stop="20261210000000 -0400" channel="GLOBOVISION">
     <title lang="es">Argumentos (?)</title>
@@ -177707,8 +177831,16 @@ En Vivo</title>
     <category lang="es">Noticiero</category>
   </programme>
   <programme start="20261210120000 -0400" stop="20261210130000 -0400" channel="GLOBOVISION">
-    <title lang="es">Noticias Globovisión (?)</title>
+    <title lang="es">Noticias Globovisión</title>
+    <desc lang="es">Otra perspectiva del acontecer diario es presentada por Globovisión, ofreciéndole a Usted un complemento que le permitirá obtener una visión aún más amplia de la noticia.(n)</desc>
+    <credits>
+      <actor>Franzi's Torrealba</actor>
+    </credits>
+    <date>2000</date>
     <category lang="es">Noticiero</category>
+    <category lang="es">Noticias</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/14047661.jpg" />
+    <country lang="es">Venezuela</country>
   </programme>
   <programme start="20261210130000 -0400" stop="20261210140000 -0400" channel="GLOBOVISION">
     <title lang="es">Kicosis (?)</title>
@@ -177719,16 +177851,29 @@ En Vivo</title>
     <category lang="es">Periodístico</category>
   </programme>
   <programme start="20261210150000 -0400" stop="20261210153000 -0400" channel="GLOBOVISION">
-    <title lang="es">Noticias Globovisión - Regiones (?)</title>
+    <title lang="es">Noticias Globovisión</title>
+    <desc lang="es">Información con especial énfasis en la realidad venezolana, lo que caracteriza a la sociedad, sus modos de vida y sus derechos humanos, su geografía, la vida cultural, deportiva, académica, política, religiosa y cultural.(n)</desc>
+    <date>2000</date>
     <category lang="es">Noticiero</category>
+    <category lang="es">Noticias</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/14060490.jpg" />
+    <country lang="es">Venezuela</country>
   </programme>
   <programme start="20261210153000 -0400" stop="20261210160000 -0400" channel="GLOBOVISION">
     <title lang="es">Noticias Globovisión - Economía (?)</title>
     <category lang="es">Economía</category>
   </programme>
   <programme start="20261210160000 -0400" stop="20261210163000 -0400" channel="GLOBOVISION">
-    <title lang="es">Noticias Globovisión - Salud (?)</title>
+    <title lang="es">Noticias Globovisión</title>
+    <desc lang="es">Espacio dedicado en su totalidad a la cobertura actualizada del mundo de la salud y los avances que en esta área marcan tendencia en Venezuela y el Mundo. Un espacio de media hora diaria donde la vida saludable es el centro de atención.(n)</desc>
+    <credits>
+      <actor>Daniela Salas</actor>
+    </credits>
+    <date>2000</date>
     <category lang="es">Salud</category>
+    <category lang="es">Noticias</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/14064190.jpg" />
+    <country lang="es">Venezuela</country>
   </programme>
   <programme start="20261210163000 -0400" stop="20261210170000 -0400" channel="GLOBOVISION">
     <title lang="es">Noticias Globovisión - Deportes (?)</title>
@@ -177773,5 +177918,1044 @@ En Vivo</title>
   <programme start="20261210230000 -0400" stop="20261211000000 -0400" channel="GLOBOVISION">
     <title lang="es">Argumentos (?)</title>
     <category lang="es">Periodístico</category>
+  </programme>
+  <programme start="20261209003500 -0400" stop="20261209013500 -0400" channel="IVC">
+    <title lang="es">Loquito por tiEpisodio 80 (?)</title>
+  </programme>
+  <programme start="20261209013500 -0400" stop="20261209023500 -0400" channel="IVC">
+    <title lang="es">Amor y esperanzaEpisodio 42 (?)</title>
+  </programme>
+  <programme start="20261209023500 -0400" stop="20261209032500 -0400" channel="IVC">
+    <title lang="es">El Rey: Vicente Fernández</title>
+    <sub-title lang="es">El Rey sin palacio</sub-title>
+    <desc lang="es">Sigue la vida del ícono de la música mexicana Vicente Fernández.(n)</desc>
+    <credits>
+      <actor>Sebastian Dante</actor>
+      <actor>Kaled Acab</actor>
+      <actor>Marcela Guirado</actor>
+      <actor>Regina Pavón</actor>
+      <actor>Ruben Zamora</actor>
+      <actor>Camila Rojas</actor>
+    </credits>
+    <date>2022</date>
+    <category lang="es">Series</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/22611494.jpg" />
+    <country lang="es">México</country>
+    <episode-num system="onscreen">S1</episode-num>
+  </programme>
+  <programme start="20261209032500 -0400" stop="20261209042500 -0400" channel="IVC">
+    <title lang="es">Los BriceñoEpisodio 31 (?)</title>
+  </programme>
+  <programme start="20261209042500 -0400" stop="20261209050000 -0400" channel="IVC">
+    <title lang="es">El recetario de Sumito S4 / 4 (?)</title>
+    <category lang="es">Cocina</category>
+  </programme>
+  <programme start="20261209050000 -0400" stop="20261209060000 -0400" channel="IVC">
+    <title lang="es">El Rey: Vicente Fernández (?)</title>
+    <category lang="es">Biográfico</category>
+  </programme>
+  <programme start="20261209060000 -0400" stop="20261209063000 -0400" channel="IVC">
+    <title lang="es">El recetario de Sumito (?)</title>
+    <category lang="es">Cocina</category>
+  </programme>
+  <programme start="20261209063000 -0400" stop="20261209083000 -0400" channel="IVC">
+    <title lang="es">A tiempo (?)</title>
+    <category lang="es">Periodístico</category>
+  </programme>
+  <programme start="20261209083000 -0400" stop="20261209090000 -0400" channel="IVC">
+    <title lang="es">Cosmos diario (?)</title>
+    <category lang="es">Interés general</category>
+  </programme>
+  <programme start="20261209090000 -0400" stop="20261209110000 -0400" channel="IVC">
+    <title lang="es">La junta (?)</title>
+    <category lang="es">Magazine</category>
+  </programme>
+  <programme start="20261209110000 -0400" stop="20261209123500 -0400" channel="IVC">
+    <title lang="es">El hormiguero (?)</title>
+    <category lang="es">Talk Show</category>
+  </programme>
+  <programme start="20261209123500 -0400" stop="20261209130500 -0400" channel="IVC">
+    <title lang="es">Ana Avellana (?)</title>
+    <category lang="es">Cocina</category>
+  </programme>
+  <programme start="20261209130500 -0400" stop="20261209140500 -0400" channel="IVC">
+    <title lang="es">La moderna (?)</title>
+    <category lang="es">Telenovela</category>
+  </programme>
+  <programme start="20261209140500 -0400" stop="20261209150000 -0400" channel="IVC">
+    <title lang="es">La Guzmán (?)</title>
+    <category lang="es">Drama</category>
+  </programme>
+  <programme start="20261209150000 -0400" stop="20261209160000 -0400" channel="IVC">
+    <title lang="es">Amor y esperanza (?)</title>
+    <category lang="es">Drama</category>
+  </programme>
+  <programme start="20261209160000 -0400" stop="20261209170000 -0400" channel="IVC">
+    <title lang="es">El Rey: Vicente Fernández</title>
+    <sub-title lang="es">Levantarse y pelear</sub-title>
+    <desc lang="es">Sigue la vida del ícono de la música mexicana Vicente Fernández.(n)</desc>
+    <credits>
+      <actor>Sebastian Dante</actor>
+      <actor>Kaled Acab</actor>
+      <actor>Marcela Guirado</actor>
+      <actor>Regina Pavón</actor>
+      <actor>Ruben Zamora</actor>
+      <actor>Camila Rojas</actor>
+    </credits>
+    <date>2022</date>
+    <category lang="es">Biográfico</category>
+    <category lang="es">Series</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/22611494.jpg" />
+    <country lang="es">México</country>
+    <episode-num system="onscreen">S1</episode-num>
+  </programme>
+  <programme start="20261209170000 -0400" stop="20261209180000 -0400" channel="IVC">
+    <title lang="es">Los Briceño (?)</title>
+    <category lang="es">Drama</category>
+  </programme>
+  <programme start="20261209180000 -0400" stop="20261209183000 -0400" channel="IVC">
+    <title lang="es">Play Top (?)</title>
+    <category lang="es">Magazine</category>
+  </programme>
+  <programme start="20261209183000 -0400" stop="20261209190000 -0400" channel="IVC">
+    <title lang="es">Antesala al juego - LVBP (?)</title>
+    <category lang="es">Béisbol</category>
+  </programme>
+  <programme start="20261209190000 -0400" stop="20261209213000 -0400" channel="IVC">
+    <title lang="es">LVBP (?)</title>
+    <category lang="es">Béisbol</category>
+  </programme>
+  <programme start="20261209213000 -0400" stop="20261209220000 -0400" channel="IVC">
+    <title lang="es">Post - LVBP (?)</title>
+    <category lang="es">Béisbol</category>
+  </programme>
+  <programme start="20261209220000 -0400" stop="20261209233500 -0400" channel="IVC">
+    <title lang="es">El hormiguero (?)</title>
+    <category lang="es">Talk Show</category>
+  </programme>
+  <programme start="20261209233500 -0400" stop="20261210003500 -0400" channel="IVC">
+    <title lang="es">La moderna (?)</title>
+    <category lang="es">Telenovela</category>
+  </programme>
+  <programme start="20261210003500 -0400" stop="20261210013500 -0400" channel="IVC">
+    <title lang="es">La Guzmán (?)</title>
+    <category lang="es">Drama</category>
+  </programme>
+  <programme start="20261210013500 -0400" stop="20261210023500 -0400" channel="IVC">
+    <title lang="es">Amor y esperanza (?)</title>
+    <category lang="es">Drama</category>
+  </programme>
+  <programme start="20261210023500 -0400" stop="20261210032500 -0400" channel="IVC">
+    <title lang="es">El Rey: Vicente Fernández</title>
+    <sub-title lang="es">Levantarse y pelear</sub-title>
+    <desc lang="es">Sigue la vida del ícono de la música mexicana Vicente Fernández.(n)</desc>
+    <credits>
+      <actor>Sebastian Dante</actor>
+      <actor>Kaled Acab</actor>
+      <actor>Marcela Guirado</actor>
+      <actor>Regina Pavón</actor>
+      <actor>Ruben Zamora</actor>
+      <actor>Camila Rojas</actor>
+    </credits>
+    <date>2022</date>
+    <category lang="es">Biográfico</category>
+    <category lang="es">Series</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/22611494.jpg" />
+    <country lang="es">México</country>
+    <episode-num system="onscreen">S1</episode-num>
+  </programme>
+  <programme start="20261210032500 -0400" stop="20261210042500 -0400" channel="IVC">
+    <title lang="es">Los Briceño (?)</title>
+    <category lang="es">Drama</category>
+  </programme>
+  <programme start="20261210042500 -0400" stop="20261210050000 -0400" channel="IVC">
+    <title lang="es">Ana Avellana (?)</title>
+    <category lang="es">Cocina</category>
+  </programme>
+  <programme start="20261210050000 -0400" stop="20261210060000 -0400" channel="IVC">
+    <title lang="es">El Rey: Vicente Fernández</title>
+    <sub-title lang="es">Levantarse y pelear</sub-title>
+    <desc lang="es">Sigue la vida del ícono de la música mexicana Vicente Fernández.(n)</desc>
+    <credits>
+      <actor>Sebastian Dante</actor>
+      <actor>Kaled Acab</actor>
+      <actor>Marcela Guirado</actor>
+      <actor>Regina Pavón</actor>
+      <actor>Ruben Zamora</actor>
+      <actor>Camila Rojas</actor>
+    </credits>
+    <date>2022</date>
+    <category lang="es">Biográfico</category>
+    <category lang="es">Series</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/22611494.jpg" />
+    <country lang="es">México</country>
+    <episode-num system="onscreen">S1</episode-num>
+  </programme>
+  <programme start="20261210060000 -0400" stop="20261210063000 -0400" channel="IVC">
+    <title lang="es">El recetario de Sumito (?)</title>
+    <category lang="es">Cocina</category>
+  </programme>
+  <programme start="20261210063000 -0400" stop="20261210083000 -0400" channel="IVC">
+    <title lang="es">A tiempo (?)</title>
+    <category lang="es">Periodístico</category>
+  </programme>
+  <programme start="20261210083000 -0400" stop="20261210090000 -0400" channel="IVC">
+    <title lang="es">Cosmos diario (?)</title>
+    <category lang="es">Interés general</category>
+  </programme>
+  <programme start="20261210090000 -0400" stop="20261210110000 -0400" channel="IVC">
+    <title lang="es">La junta (?)</title>
+    <category lang="es">Magazine</category>
+  </programme>
+  <programme start="20261210110000 -0400" stop="20261210123500 -0400" channel="IVC">
+    <title lang="es">El hormiguero (?)</title>
+    <category lang="es">Talk Show</category>
+  </programme>
+  <programme start="20261210123500 -0400" stop="20261210130500 -0400" channel="IVC">
+    <title lang="es">Hacer de comer (?)</title>
+    <category lang="es">Cocina</category>
+  </programme>
+  <programme start="20261210130500 -0400" stop="20261210140500 -0400" channel="IVC">
+    <title lang="es">La moderna (?)</title>
+    <category lang="es">Telenovela</category>
+  </programme>
+  <programme start="20261210140500 -0400" stop="20261210150000 -0400" channel="IVC">
+    <title lang="es">La Guzmán (?)</title>
+    <category lang="es">Drama</category>
+  </programme>
+  <programme start="20261210150000 -0400" stop="20261210160000 -0400" channel="IVC">
+    <title lang="es">Amor y esperanza (?)</title>
+    <category lang="es">Drama</category>
+  </programme>
+  <programme start="20261210160000 -0400" stop="20261210170000 -0400" channel="IVC">
+    <title lang="es">El Rey: Vicente Fernández (?)</title>
+    <category lang="es">Biográfico</category>
+  </programme>
+  <programme start="20261210170000 -0400" stop="20261210180000 -0400" channel="IVC">
+    <title lang="es">Los Briceño (?)</title>
+    <category lang="es">Drama</category>
+  </programme>
+  <programme start="20261210180000 -0400" stop="20261210183000 -0400" channel="IVC">
+    <title lang="es">Play Top (?)</title>
+    <category lang="es">Magazine</category>
+  </programme>
+  <programme start="20261210183000 -0400" stop="20261210190000 -0400" channel="IVC">
+    <title lang="es">Antesala al juego - LVBP (?)</title>
+    <category lang="es">Béisbol</category>
+  </programme>
+  <programme start="20261210190000 -0400" stop="20261210213000 -0400" channel="IVC">
+    <title lang="es">LVBP (?)</title>
+    <category lang="es">Béisbol</category>
+  </programme>
+  <programme start="20261210213000 -0400" stop="20261210220000 -0400" channel="IVC">
+    <title lang="es">Post - LVBP (?)</title>
+    <category lang="es">Béisbol</category>
+  </programme>
+  <programme start="20261210220000 -0400" stop="20261210232000 -0400" channel="IVC">
+    <title lang="es">El hormiguero (?)</title>
+    <category lang="es">Talk Show</category>
+  </programme>
+  <programme start="20261210232000 -0400" stop="20261211002000 -0400" channel="IVC">
+    <title lang="es">La moderna (?)</title>
+    <category lang="es">Telenovela</category>
+  </programme>
+  <programme start="20261209000000 -0400" stop="20261209000300 -0400" channel="MERIDIANO TV">
+    <title lang="es">Himno Nacional (?)</title>
+  </programme>
+  <programme start="20261209000300 -0400" stop="20261209003000 -0400" channel="MERIDIANO TV">
+    <title lang="es">Gaceta Hípica</title>
+    <desc lang="es">Aquí encontrarás carreras, pronósticos, trabajos especiales, investigaciones, análisis y los más acertados comentarios de los especialistas en carreras de caballos.(n)</desc>
+    <credits>
+      <actor>José Armao</actor>
+    </credits>
+    <date>2000</date>
+    <category lang="es">Deportes</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/11420888.jpg" />
+    <country lang="es">Venezuela</country>
+  </programme>
+  <programme start="20261209003000 -0400" stop="20261209010000 -0400" channel="MERIDIANO TV">
+    <title lang="es">Mobil One (?)</title>
+  </programme>
+  <programme start="20261209010000 -0400" stop="20261209030000 -0400" channel="MERIDIANO TV">
+    <title lang="es">Chiringuito de Jugones (?)</title>
+  </programme>
+  <programme start="20261209030000 -0400" stop="20261209040000 -0400" channel="MERIDIANO TV">
+    <title lang="es">Tercer tiempo (?)</title>
+    <category lang="es">Fútbol</category>
+  </programme>
+  <programme start="20261209040000 -0400" stop="20261209050000 -0400" channel="MERIDIANO TV">
+    <title lang="es">Noticiero Meridiano - Tarde (?)</title>
+    <category lang="es">Noticiero</category>
+  </programme>
+  <programme start="20261209050000 -0400" stop="20261209060000 -0400" channel="MERIDIANO TV">
+    <title lang="es">Gaceta Hípica</title>
+    <desc lang="es">Aquí encontrarás carreras, pronósticos, trabajos especiales, investigaciones, análisis y los más acertados comentarios de los especialistas en carreras de caballos.(n)</desc>
+    <credits>
+      <actor>José Armao</actor>
+    </credits>
+    <date>2000</date>
+    <category lang="es">Equitación</category>
+    <category lang="es">Deportes</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/11420888.jpg" />
+    <country lang="es">Venezuela</country>
+  </programme>
+  <programme start="20261209060000 -0400" stop="20261209060300 -0400" channel="MERIDIANO TV">
+    <title lang="es">Himno Nacional (?)</title>
+    <category lang="es">Cultural</category>
+  </programme>
+  <programme start="20261209060300 -0400" stop="20261209070000 -0400" channel="MERIDIANO TV">
+    <title lang="es">El camino antiguo (?)</title>
+    <category lang="es">Religioso</category>
+  </programme>
+  <programme start="20261209070000 -0400" stop="20261209080000 -0400" channel="MERIDIANO TV">
+    <title lang="es">Chiringuito de Jugones (?)</title>
+    <category lang="es">Fútbol</category>
+  </programme>
+  <programme start="20261209080000 -0400" stop="20261209083000 -0400" channel="MERIDIANO TV">
+    <title lang="es">Raquel al día (?)</title>
+    <category lang="es">Salud</category>
+  </programme>
+  <programme start="20261209083000 -0400" stop="20261209103000 -0400" channel="MERIDIANO TV">
+    <title lang="es">Meridiano Televisión (?)</title>
+    <category lang="es">Deportivo</category>
+  </programme>
+  <programme start="20261209103000 -0400" stop="20261209110000 -0400" channel="MERIDIANO TV">
+    <title lang="es">Raquel al día (?)</title>
+    <category lang="es">Salud</category>
+  </programme>
+  <programme start="20261209110000 -0400" stop="20261209120000 -0400" channel="MERIDIANO TV">
+    <title lang="es">Meridiano Televisión (?)</title>
+    <category lang="es">Deportivo</category>
+  </programme>
+  <programme start="20261209120000 -0400" stop="20261209130000 -0400" channel="MERIDIANO TV">
+    <title lang="es">Noticiero Meridiano - Mediodía (?)</title>
+    <category lang="es">Noticiero</category>
+  </programme>
+  <programme start="20261209130000 -0400" stop="20261209150000 -0400" channel="MERIDIANO TV">
+    <title lang="es">Meridiano Televisión (?)</title>
+    <category lang="es">Deportivo</category>
+  </programme>
+  <programme start="20261209150000 -0400" stop="20261209153000 -0400" channel="MERIDIANO TV">
+    <title lang="es">Los viajes de Montenegro (?)</title>
+    <category lang="es">Turismo</category>
+  </programme>
+  <programme start="20261209153000 -0400" stop="20261209160000 -0400" channel="MERIDIANO TV">
+    <title lang="es">Máxima velocidad (?)</title>
+    <category lang="es">Automovilismo</category>
+  </programme>
+  <programme start="20261209160000 -0400" stop="20261209170000 -0400" channel="MERIDIANO TV">
+    <title lang="es">Extra Inning (?)</title>
+    <category lang="es">Béisbol</category>
+  </programme>
+  <programme start="20261209170000 -0400" stop="20261209180000 -0400" channel="MERIDIANO TV">
+    <title lang="es">Noticiero Meridiano</title>
+    <desc lang="es">Información actualizada de todos los deportes nacionales e internacionales.(n)</desc>
+    <date>2000</date>
+    <category lang="es">Noticiero</category>
+    <category lang="es">Noticias</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/11296370.jpg" />
+    <country lang="es">Venezuela</country>
+  </programme>
+  <programme start="20261209180000 -0400" stop="20261209190000 -0400" channel="MERIDIANO TV">
+    <title lang="es">Tercer tiempo (?)</title>
+    <category lang="es">Fútbol</category>
+  </programme>
+  <programme start="20261209190000 -0400" stop="20261209210000 -0400" channel="MERIDIANO TV">
+    <title lang="es">Meridiano Televisión (?)</title>
+    <category lang="es">Deportivo</category>
+  </programme>
+  <programme start="20261209210000 -0400" stop="20261209213000 -0400" channel="MERIDIANO TV">
+    <title lang="es">Rally Portugal</title>
+    <desc lang="es">Un repaso acerca de lo más destacado de las jornadas de competición en el marco del Rally de Portugal de 2025. El público podrá disfrutar de uno de los eventos clásicos del WRC con desafiantes etapas de grava al este y al sur de Oporto.(n)</desc>
+    <date>2025</date>
+    <category lang="es">Rally</category>
+    <category lang="es">Deportes</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1988218012.jpg" />
+    <country lang="es">Portugal</country>
+  </programme>
+  <programme start="20261209213000 -0400" stop="20261209233000 -0400" channel="MERIDIANO TV">
+    <title lang="es">Chiringuito de Jugones (?)</title>
+    <category lang="es">Fútbol</category>
+  </programme>
+  <programme start="20261209233000 -0400" stop="20261210000000 -0400" channel="MERIDIANO TV">
+    <title lang="es">Gaceta Hípica</title>
+    <desc lang="es">Aquí encontrarás carreras, pronósticos, trabajos especiales, investigaciones, análisis y los más acertados comentarios de los especialistas en carreras de caballos.(n)</desc>
+    <credits>
+      <actor>José Armao</actor>
+    </credits>
+    <date>2000</date>
+    <category lang="es">Equitación</category>
+    <category lang="es">Deportes</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/11420888.jpg" />
+    <country lang="es">Venezuela</country>
+  </programme>
+  <programme start="20261210000000 -0400" stop="20261210000300 -0400" channel="MERIDIANO TV">
+    <title lang="es">Himno Nacional (?)</title>
+    <category lang="es">Cultural</category>
+  </programme>
+  <programme start="20261210000300 -0400" stop="20261210003000 -0400" channel="MERIDIANO TV">
+    <title lang="es">Gaceta Hípica</title>
+    <desc lang="es">Aquí encontrarás carreras, pronósticos, trabajos especiales, investigaciones, análisis y los más acertados comentarios de los especialistas en carreras de caballos.(n)</desc>
+    <credits>
+      <actor>José Armao</actor>
+    </credits>
+    <date>2000</date>
+    <category lang="es">Equitación</category>
+    <category lang="es">Deportes</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/11420888.jpg" />
+    <country lang="es">Venezuela</country>
+  </programme>
+  <programme start="20261210003000 -0400" stop="20261210010000 -0400" channel="MERIDIANO TV">
+    <title lang="es">The Ocean Race</title>
+    <desc lang="es">The Ocean Race 2023 es la decimocuarta edición de la vuelta al mundo a vela. La regata comenzó en Alicante el 8 de enero de 2023 y terminará en Génova en junio de 2023 en ambos casos con una regata costera.(n)</desc>
+    <date>2023</date>
+    <category lang="es">Náutica</category>
+    <category lang="es">Deportes</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/27361848.jpg" />
+  </programme>
+  <programme start="20261210010000 -0400" stop="20261210030000 -0400" channel="MERIDIANO TV">
+    <title lang="es">Chiringuito de jugones (?)</title>
+    <category lang="es">Fútbol</category>
+  </programme>
+  <programme start="20261210030000 -0400" stop="20261210040000 -0400" channel="MERIDIANO TV">
+    <title lang="es">Tercer tiempo (?)</title>
+    <category lang="es">Fútbol</category>
+  </programme>
+  <programme start="20261210040000 -0400" stop="20261210050000 -0400" channel="MERIDIANO TV">
+    <title lang="es">Noticiero Meridiano - Tarde (?)</title>
+    <category lang="es">Noticiero</category>
+  </programme>
+  <programme start="20261210050000 -0400" stop="20261210060000 -0400" channel="MERIDIANO TV">
+    <title lang="es">Gaceta Hípica</title>
+    <desc lang="es">Aquí encontrarás carreras, pronósticos, trabajos especiales, investigaciones, análisis y los más acertados comentarios de los especialistas en carreras de caballos.(n)</desc>
+    <credits>
+      <actor>José Armao</actor>
+    </credits>
+    <date>2000</date>
+    <category lang="es">Equitación</category>
+    <category lang="es">Deportes</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/11420888.jpg" />
+    <country lang="es">Venezuela</country>
+  </programme>
+  <programme start="20261210060000 -0400" stop="20261210060300 -0400" channel="MERIDIANO TV">
+    <title lang="es">Himno Nacional (?)</title>
+    <category lang="es">Cultural</category>
+  </programme>
+  <programme start="20261210060300 -0400" stop="20261210070000 -0400" channel="MERIDIANO TV">
+    <title lang="es">El camino antiguo (?)</title>
+    <category lang="es">Religioso</category>
+  </programme>
+  <programme start="20261210070000 -0400" stop="20261210080000 -0400" channel="MERIDIANO TV">
+    <title lang="es">Chiringuito de Jugones (?)</title>
+    <category lang="es">Fútbol</category>
+  </programme>
+  <programme start="20261210080000 -0400" stop="20261210083000 -0400" channel="MERIDIANO TV">
+    <title lang="es">Raquel al día (?)</title>
+    <category lang="es">Salud</category>
+  </programme>
+  <programme start="20261210083000 -0400" stop="20261210103000 -0400" channel="MERIDIANO TV">
+    <title lang="es">Meridiano Televisión (?)</title>
+    <category lang="es">Deportivo</category>
+  </programme>
+  <programme start="20261210103000 -0400" stop="20261210110000 -0400" channel="MERIDIANO TV">
+    <title lang="es">Raquel al día (?)</title>
+    <category lang="es">Salud</category>
+  </programme>
+  <programme start="20261210110000 -0400" stop="20261210120000 -0400" channel="MERIDIANO TV">
+    <title lang="es">Rally Abu Dhabi</title>
+    <desc lang="es">El legendario Abu Dhabi Challenge, uno de los rally internacionales de cross country más prestigiosos del mundo, desafía a los mejores pilotos por las míticas rutas de los Emiratos Árabes Unidos.(n)</desc>
+    <date>2000</date>
+    <category lang="es">Rally</category>
+    <category lang="es">Deportes</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/7155726.jpg" />
+    <country lang="es">España</country>
+  </programme>
+  <programme start="20261210120000 -0400" stop="20261210130000 -0400" channel="MERIDIANO TV">
+    <title lang="es">Noticiero Meridiano</title>
+    <desc lang="es">Información actualizada de todos los deportes nacionales e internacionales.(n)</desc>
+    <date>2000</date>
+    <category lang="es">Noticiero</category>
+    <category lang="es">Noticias</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/11275899.jpg" />
+    <country lang="es">Venezuela</country>
+  </programme>
+  <programme start="20261210130000 -0400" stop="20261210150000 -0400" channel="MERIDIANO TV">
+    <title lang="es">Meridiano Televisión (?)</title>
+    <category lang="es">Deportivo</category>
+  </programme>
+  <programme start="20261210150000 -0400" stop="20261210160000 -0400" channel="MERIDIANO TV">
+    <title lang="es">Estrellas y deportes (?)</title>
+    <category lang="es">Deportivo</category>
+  </programme>
+  <programme start="20261210160000 -0400" stop="20261210170000 -0400" channel="MERIDIANO TV">
+    <title lang="es">Extra Inning (?)</title>
+    <category lang="es">Béisbol</category>
+  </programme>
+  <programme start="20261210170000 -0400" stop="20261210180000 -0400" channel="MERIDIANO TV">
+    <title lang="es">Noticiero Meridiano - Tarde (?)</title>
+    <category lang="es">Noticiero</category>
+  </programme>
+  <programme start="20261210180000 -0400" stop="20261210190000 -0400" channel="MERIDIANO TV">
+    <title lang="es">Tercer tiempo (?)</title>
+    <category lang="es">Fútbol</category>
+  </programme>
+  <programme start="20261210190000 -0400" stop="20261210210000 -0400" channel="MERIDIANO TV">
+    <title lang="es">Meridiano Televisión (?)</title>
+    <category lang="es">Deportivo</category>
+  </programme>
+  <programme start="20261210210000 -0400" stop="20261210213000 -0400" channel="MERIDIANO TV">
+    <title lang="es">Los viajes de Montenegro (?)</title>
+    <category lang="es">Turismo</category>
+  </programme>
+  <programme start="20261210213000 -0400" stop="20261210233000 -0400" channel="MERIDIANO TV">
+    <title lang="es">Chiringuito de jugones (?)</title>
+    <category lang="es">Fútbol</category>
+  </programme>
+  <programme start="20261210233000 -0400" stop="20261211000000 -0400" channel="MERIDIANO TV">
+    <title lang="es">Gaceta Hípica</title>
+    <desc lang="es">Aquí encontrarás carreras, pronósticos, trabajos especiales, investigaciones, análisis y los más acertados comentarios de los especialistas en carreras de caballos.(n)</desc>
+    <credits>
+      <actor>José Armao</actor>
+    </credits>
+    <date>2000</date>
+    <category lang="es">Equitación</category>
+    <category lang="es">Deportes</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/11420888.jpg" />
+    <country lang="es">Venezuela</country>
+  </programme>
+  <programme start="20261209000000 -0400" stop="20261209000500 -0400" channel="SHOWVEN TV">
+    <title lang="es">Himno nacional de la República Bolivariana de Venezuela</title>
+    <date>2000</date>
+    <category lang="es">Musicales</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/13525169.jpg" />
+    <country lang="es">Venezuela</country>
+  </programme>
+  <programme start="20261209000500 -0400" stop="20261209010000 -0400" channel="SHOWVEN TV">
+    <title lang="es">ShowVen música (?)</title>
+  </programme>
+  <programme start="20261209010000 -0400" stop="20261209020000 -0400" channel="SHOWVEN TV">
+    <title lang="es">ShowVen música (?)</title>
+  </programme>
+  <programme start="20261209020000 -0400" stop="20261209030000 -0400" channel="SHOWVEN TV">
+    <title lang="es">ShowVen música (?)</title>
+  </programme>
+  <programme start="20261209030000 -0400" stop="20261209040000 -0400" channel="SHOWVEN TV">
+    <title lang="es">ShowVen música (?)</title>
+    <category lang="es">Musical</category>
+  </programme>
+  <programme start="20261209040000 -0400" stop="20261209050000 -0400" channel="SHOWVEN TV">
+    <title lang="es">ShowVen música (?)</title>
+    <category lang="es">Musical</category>
+  </programme>
+  <programme start="20261209050000 -0400" stop="20261209060000 -0400" channel="SHOWVEN TV">
+    <title lang="es">ShowVen música (?)</title>
+    <category lang="es">Musical</category>
+  </programme>
+  <programme start="20261209060000 -0400" stop="20261209060500 -0400" channel="SHOWVEN TV">
+    <title lang="es">Himno nacional de la República Bolivariana de Venezuela</title>
+    <date>2000</date>
+    <category lang="es">Interés general</category>
+    <category lang="es">Musicales</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/13525169.jpg" />
+    <country lang="es">Venezuela</country>
+  </programme>
+  <programme start="20261209060500 -0400" stop="20261209070000 -0400" channel="SHOWVEN TV">
+    <title lang="es">ShowVen música (?)</title>
+    <category lang="es">Musical</category>
+  </programme>
+  <programme start="20261209070000 -0400" stop="20261209080000 -0400" channel="SHOWVEN TV">
+    <title lang="es">ShowVen música (?)</title>
+    <category lang="es">Musical</category>
+  </programme>
+  <programme start="20261209080000 -0400" stop="20261209090000 -0400" channel="SHOWVEN TV">
+    <title lang="es">ShowVen música (?)</title>
+    <category lang="es">Musical</category>
+  </programme>
+  <programme start="20261209090000 -0400" stop="20261209100000 -0400" channel="SHOWVEN TV">
+    <title lang="es">ShowVen música (?)</title>
+    <category lang="es">Musical</category>
+  </programme>
+  <programme start="20261209100000 -0400" stop="20261209110000 -0400" channel="SHOWVEN TV">
+    <title lang="es">ShowVen música (?)</title>
+    <category lang="es">Musical</category>
+  </programme>
+  <programme start="20261209110000 -0400" stop="20261209120000 -0400" channel="SHOWVEN TV">
+    <title lang="es">ShowVen música (?)</title>
+    <category lang="es">Musical</category>
+  </programme>
+  <programme start="20261209120000 -0400" stop="20261209130000 -0400" channel="SHOWVEN TV">
+    <title lang="es">ShowVen música (?)</title>
+    <category lang="es">Musical</category>
+  </programme>
+  <programme start="20261209130000 -0400" stop="20261209140000 -0400" channel="SHOWVEN TV">
+    <title lang="es">ShowVen música (?)</title>
+    <category lang="es">Musical</category>
+  </programme>
+  <programme start="20261209140000 -0400" stop="20261209150000 -0400" channel="SHOWVEN TV">
+    <title lang="es">ShowVen música</title>
+    <date>2000</date>
+    <category lang="es">Musical</category>
+    <category lang="es">Musicales</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/27678365.jpg" />
+    <country lang="es">Venezuela</country>
+  </programme>
+  <programme start="20261209150000 -0400" stop="20261209160000 -0400" channel="SHOWVEN TV">
+    <title lang="es">ShowVen música</title>
+    <date>2000</date>
+    <category lang="es">Musical</category>
+    <category lang="es">Musicales</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/27678365.jpg" />
+    <country lang="es">Venezuela</country>
+  </programme>
+  <programme start="20261209160000 -0400" stop="20261209170000 -0400" channel="SHOWVEN TV">
+    <title lang="es">ShowVen música</title>
+    <date>2000</date>
+    <category lang="es">Musical</category>
+    <category lang="es">Musicales</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/27678365.jpg" />
+    <country lang="es">Venezuela</country>
+  </programme>
+  <programme start="20261209170000 -0400" stop="20261209180000 -0400" channel="SHOWVEN TV">
+    <title lang="es">ShowVen música</title>
+    <date>2000</date>
+    <category lang="es">Musical</category>
+    <category lang="es">Musicales</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/27678365.jpg" />
+    <country lang="es">Venezuela</country>
+  </programme>
+  <programme start="20261209180000 -0400" stop="20261209190000 -0400" channel="SHOWVEN TV">
+    <title lang="es">ShowVen música (?)</title>
+    <category lang="es">Musical</category>
+  </programme>
+  <programme start="20261209190000 -0400" stop="20261209200000 -0400" channel="SHOWVEN TV">
+    <title lang="es">ShowVen música</title>
+    <date>2000</date>
+    <category lang="es">Musical</category>
+    <category lang="es">Musicales</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/27678365.jpg" />
+    <country lang="es">Venezuela</country>
+  </programme>
+  <programme start="20261209200000 -0400" stop="20261209210000 -0400" channel="SHOWVEN TV">
+    <title lang="es">ShowVen música</title>
+    <date>2000</date>
+    <category lang="es">Musical</category>
+    <category lang="es">Musicales</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/27678365.jpg" />
+    <country lang="es">Venezuela</country>
+  </programme>
+  <programme start="20261209210000 -0400" stop="20261209220000 -0400" channel="SHOWVEN TV">
+    <title lang="es">ShowVen música</title>
+    <date>2000</date>
+    <category lang="es">Musical</category>
+    <category lang="es">Musicales</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/27678365.jpg" />
+    <country lang="es">Venezuela</country>
+  </programme>
+  <programme start="20261209220000 -0400" stop="20261209230000 -0400" channel="SHOWVEN TV">
+    <title lang="es">ShowVen música</title>
+    <date>2000</date>
+    <category lang="es">Musical</category>
+    <category lang="es">Musicales</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/27678365.jpg" />
+    <country lang="es">Venezuela</country>
+  </programme>
+  <programme start="20261209230000 -0400" stop="20261210000000 -0400" channel="SHOWVEN TV">
+    <title lang="es">ShowVen música</title>
+    <date>2000</date>
+    <category lang="es">Musical</category>
+    <category lang="es">Musicales</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/27678365.jpg" />
+    <country lang="es">Venezuela</country>
+  </programme>
+  <programme start="20261210000000 -0400" stop="20261210000500 -0400" channel="SHOWVEN TV">
+    <title lang="es">Himno nacional de la República Bolivariana de Venezuela</title>
+    <date>2000</date>
+    <category lang="es">Interés general</category>
+    <category lang="es">Musicales</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/13525169.jpg" />
+    <country lang="es">Venezuela</country>
+  </programme>
+  <programme start="20261210000500 -0400" stop="20261210010000 -0400" channel="SHOWVEN TV">
+    <title lang="es">ShowVen música (?)</title>
+    <category lang="es">Musical</category>
+  </programme>
+  <programme start="20261210010000 -0400" stop="20261210020000 -0400" channel="SHOWVEN TV">
+    <title lang="es">ShowVen música</title>
+    <date>2000</date>
+    <category lang="es">Musical</category>
+    <category lang="es">Musicales</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/27678365.jpg" />
+    <country lang="es">Venezuela</country>
+  </programme>
+  <programme start="20261210020000 -0400" stop="20261210030000 -0400" channel="SHOWVEN TV">
+    <title lang="es">ShowVen música</title>
+    <date>2000</date>
+    <category lang="es">Musical</category>
+    <category lang="es">Musicales</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/27678365.jpg" />
+    <country lang="es">Venezuela</country>
+  </programme>
+  <programme start="20261210030000 -0400" stop="20261210040000 -0400" channel="SHOWVEN TV">
+    <title lang="es">ShowVen música</title>
+    <date>2000</date>
+    <category lang="es">Musical</category>
+    <category lang="es">Musicales</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/27678365.jpg" />
+    <country lang="es">Venezuela</country>
+  </programme>
+  <programme start="20261210040000 -0400" stop="20261210050000 -0400" channel="SHOWVEN TV">
+    <title lang="es">ShowVen música (?)</title>
+    <category lang="es">Musical</category>
+  </programme>
+  <programme start="20261210050000 -0400" stop="20261210060000 -0400" channel="SHOWVEN TV">
+    <title lang="es">ShowVen música</title>
+    <date>2000</date>
+    <category lang="es">Musical</category>
+    <category lang="es">Musicales</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/27678365.jpg" />
+    <country lang="es">Venezuela</country>
+  </programme>
+  <programme start="20261210060000 -0400" stop="20261210060500 -0400" channel="SHOWVEN TV">
+    <title lang="es">Himno nacional de la República Bolivariana de Venezuela</title>
+    <date>2000</date>
+    <category lang="es">Interés general</category>
+    <category lang="es">Musicales</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/13525169.jpg" />
+    <country lang="es">Venezuela</country>
+  </programme>
+  <programme start="20261210060500 -0400" stop="20261210070000 -0400" channel="SHOWVEN TV">
+    <title lang="es">ShowVen música</title>
+    <date>2000</date>
+    <category lang="es">Musical</category>
+    <category lang="es">Musicales</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/27678365.jpg" />
+    <country lang="es">Venezuela</country>
+  </programme>
+  <programme start="20261210070000 -0400" stop="20261210080000 -0400" channel="SHOWVEN TV">
+    <title lang="es">ShowVen música</title>
+    <date>2000</date>
+    <category lang="es">Musical</category>
+    <category lang="es">Musicales</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/27678365.jpg" />
+    <country lang="es">Venezuela</country>
+  </programme>
+  <programme start="20261210080000 -0400" stop="20261210090000 -0400" channel="SHOWVEN TV">
+    <title lang="es">ShowVen música</title>
+    <date>2000</date>
+    <category lang="es">Musical</category>
+    <category lang="es">Musicales</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/27678365.jpg" />
+    <country lang="es">Venezuela</country>
+  </programme>
+  <programme start="20261210090000 -0400" stop="20261210100000 -0400" channel="SHOWVEN TV">
+    <title lang="es">Corazón llanero</title>
+    <desc lang="es">Espacio para conocer la cultura folclórica y todas sus creaciones.(n)</desc>
+    <date>2000</date>
+    <category lang="es">Musical</category>
+    <category lang="es">Musicales</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/4977819.jpg" />
+    <country lang="es">Venezuela</country>
+  </programme>
+  <programme start="20261210100000 -0400" stop="20261210110000 -0400" channel="SHOWVEN TV">
+    <title lang="es">ShowVen música</title>
+    <date>2000</date>
+    <category lang="es">Musical</category>
+    <category lang="es">Musicales</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/27678365.jpg" />
+    <country lang="es">Venezuela</country>
+  </programme>
+  <programme start="20261210110000 -0400" stop="20261210120000 -0400" channel="SHOWVEN TV">
+    <title lang="es">ShowVen música</title>
+    <date>2000</date>
+    <category lang="es">Musical</category>
+    <category lang="es">Musicales</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/27678365.jpg" />
+    <country lang="es">Venezuela</country>
+  </programme>
+  <programme start="20261210120000 -0400" stop="20261210130000 -0400" channel="SHOWVEN TV">
+    <title lang="es">ShowVen música</title>
+    <date>2000</date>
+    <category lang="es">Musical</category>
+    <category lang="es">Musicales</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/27678365.jpg" />
+    <country lang="es">Venezuela</country>
+  </programme>
+  <programme start="20261210130000 -0400" stop="20261210140000 -0400" channel="SHOWVEN TV">
+    <title lang="es">ShowVen música</title>
+    <date>2000</date>
+    <category lang="es">Musical</category>
+    <category lang="es">Musicales</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/27678365.jpg" />
+    <country lang="es">Venezuela</country>
+  </programme>
+  <programme start="20261210140000 -0400" stop="20261210150000 -0400" channel="SHOWVEN TV">
+    <title lang="es">ShowVen música</title>
+    <date>2000</date>
+    <category lang="es">Musical</category>
+    <category lang="es">Musicales</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/27678365.jpg" />
+    <country lang="es">Venezuela</country>
+  </programme>
+  <programme start="20261210150000 -0400" stop="20261210160000 -0400" channel="SHOWVEN TV">
+    <title lang="es">ShowVen música</title>
+    <date>2000</date>
+    <category lang="es">Musical</category>
+    <category lang="es">Musicales</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/27678365.jpg" />
+    <country lang="es">Venezuela</country>
+  </programme>
+  <programme start="20261210160000 -0400" stop="20261210170000 -0400" channel="SHOWVEN TV">
+    <title lang="es">ShowVen música</title>
+    <date>2000</date>
+    <category lang="es">Musical</category>
+    <category lang="es">Musicales</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/27678365.jpg" />
+    <country lang="es">Venezuela</country>
+  </programme>
+  <programme start="20261210170000 -0400" stop="20261210180000 -0400" channel="SHOWVEN TV">
+    <title lang="es">ShowVen música</title>
+    <date>2000</date>
+    <category lang="es">Musical</category>
+    <category lang="es">Musicales</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/27678365.jpg" />
+    <country lang="es">Venezuela</country>
+  </programme>
+  <programme start="20261210180000 -0400" stop="20261210190000 -0400" channel="SHOWVEN TV">
+    <title lang="es">ShowVen música</title>
+    <date>2000</date>
+    <category lang="es">Musical</category>
+    <category lang="es">Musicales</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/27678365.jpg" />
+    <country lang="es">Venezuela</country>
+  </programme>
+  <programme start="20261210190000 -0400" stop="20261210200000 -0400" channel="SHOWVEN TV">
+    <title lang="es">ShowVen música</title>
+    <date>2000</date>
+    <category lang="es">Musical</category>
+    <category lang="es">Musicales</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/27678365.jpg" />
+    <country lang="es">Venezuela</country>
+  </programme>
+  <programme start="20261210200000 -0400" stop="20261210210000 -0400" channel="SHOWVEN TV">
+    <title lang="es">ShowVen música</title>
+    <date>2000</date>
+    <category lang="es">Musical</category>
+    <category lang="es">Musicales</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/27678365.jpg" />
+    <country lang="es">Venezuela</country>
+  </programme>
+  <programme start="20261210210000 -0400" stop="20261210220000 -0400" channel="SHOWVEN TV">
+    <title lang="es">ShowVen música</title>
+    <date>2000</date>
+    <category lang="es">Musical</category>
+    <category lang="es">Musicales</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/27678365.jpg" />
+    <country lang="es">Venezuela</country>
+  </programme>
+  <programme start="20261210220000 -0400" stop="20261210230000 -0400" channel="SHOWVEN TV">
+    <title lang="es">ShowVen música</title>
+    <date>2000</date>
+    <category lang="es">Musical</category>
+    <category lang="es">Musicales</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/27678365.jpg" />
+    <country lang="es">Venezuela</country>
+  </programme>
+  <programme start="20261210230000 -0400" stop="20261211000000 -0400" channel="SHOWVEN TV">
+    <title lang="es">ShowVen música</title>
+    <date>2000</date>
+    <category lang="es">Musical</category>
+    <category lang="es">Musicales</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/27678365.jpg" />
+    <country lang="es">Venezuela</country>
+  </programme>
+  <programme start="20261209000000 -0400" stop="20261209004500 -0400" channel="TELEVEN">
+    <title lang="es">No desista (?)</title>
+  </programme>
+  <programme start="20261209004500 -0400" stop="20261209013000 -0400" channel="TELEVEN">
+    <title lang="es">Problemas y soluciones (?)</title>
+  </programme>
+  <programme start="20261209013000 -0400" stop="20261209023000 -0400" channel="TELEVEN">
+    <title lang="es">El noticiero - Emisión meridiana (?)</title>
+  </programme>
+  <programme start="20261209023000 -0400" stop="20261209041500 -0400" channel="TELEVEN">
+    <title lang="es">Vitrina hoy (?)</title>
+  </programme>
+  <programme start="20261209041500 -0400" stop="20261209050000 -0400" channel="TELEVEN">
+    <title lang="es">La bomba (?)</title>
+    <category lang="es">Magazine</category>
+  </programme>
+  <programme start="20261209050000 -0400" stop="20261209060000 -0400" channel="TELEVEN">
+    <title lang="es">Nacer contigo (?)</title>
+    <category lang="es">Telenovela</category>
+  </programme>
+  <programme start="20261209060000 -0400" stop="20261209083000 -0400" channel="TELEVEN">
+    <title lang="es">El noticiero - Primera emisión (?)</title>
+    <category lang="es">Noticiero</category>
+  </programme>
+  <programme start="20261209083000 -0400" stop="20261209085000 -0400" channel="TELEVEN">
+    <title lang="es">Palabra cierta (?)</title>
+    <category lang="es">Interés general</category>
+  </programme>
+  <programme start="20261209085000 -0400" stop="20261209090000 -0400" channel="TELEVEN">
+    <title lang="es">Previa - Copa Mundial Sub-17 de la FIFA 2026 (?)</title>
+    <category lang="es">Fútbol</category>
+  </programme>
+  <programme start="20261209090000 -0400" stop="20261209110000 -0400" channel="TELEVEN">
+    <title lang="es">Copa Mundial Sub-17 de la FIFA 2026 (?)</title>
+    <category lang="es">Fútbol</category>
+  </programme>
+  <programme start="20261209110000 -0400" stop="20261209130000 -0400" channel="TELEVEN">
+    <title lang="es">Copa Mundial Sub-17 de la FIFA 2026 (?)</title>
+    <category lang="es">Fútbol</category>
+  </programme>
+  <programme start="20261209130000 -0400" stop="20261209140000 -0400" channel="TELEVEN">
+    <title lang="es">Mi verdad oculta (?)</title>
+    <category lang="es">Telenovela</category>
+  </programme>
+  <programme start="20261209140000 -0400" stop="20261209150000 -0400" channel="TELEVEN">
+    <title lang="es">Trapos íntimos (?)</title>
+    <category lang="es">Telenovela</category>
+  </programme>
+  <programme start="20261209150000 -0400" stop="20261209160000 -0400" channel="TELEVEN">
+    <title lang="es">Lágrimas de justicia (?)</title>
+    <category lang="es">Drama</category>
+  </programme>
+  <programme start="20261209160000 -0400" stop="20261209170000 -0400" channel="TELEVEN">
+    <title lang="es">El buen doctor (?)</title>
+    <category lang="es">Drama</category>
+  </programme>
+  <programme start="20261209170000 -0400" stop="20261209180000 -0400" channel="TELEVEN">
+    <title lang="es">Lo que callamos las mujeres (?)</title>
+    <category lang="es">Drama</category>
+  </programme>
+  <programme start="20261209180000 -0400" stop="20261209190000 -0400" channel="TELEVEN">
+    <title lang="es">Se ha dicho (?)</title>
+    <category lang="es">Interés general</category>
+  </programme>
+  <programme start="20261209190000 -0400" stop="20261209200000 -0400" channel="TELEVEN">
+    <title lang="es">Tele deportes (?)</title>
+    <category lang="es">Deportivo</category>
+  </programme>
+  <programme start="20261209200000 -0400" stop="20261209210000 -0400" channel="TELEVEN">
+    <title lang="es">Código 360 (?)</title>
+    <category lang="es">Político</category>
+  </programme>
+  <programme start="20261209210000 -0400" stop="20261209220000 -0400" channel="TELEVEN">
+    <title lang="es">Enfermeras</title>
+    <desc lang="es">Una serie que presenta el día a día de un hospital y el drama de sus empleados y pacientes.(n)</desc>
+    <credits>
+      <actor>Nina Caicedo</actor>
+      <actor>Viña Machado</actor>
+      <actor>Pedro Palacio</actor>
+      <actor>Julián Trujillo</actor>
+      <actor>Diana Hoyos</actor>
+      <actor>Pedro Palacios</actor>
+    </credits>
+    <date>2019</date>
+    <category lang="es">Romántica</category>
+    <category lang="es">Series</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/14971908.jpg" />
+    <country lang="es">Colombia</country>
+  </programme>
+  <programme start="20261209220000 -0400" stop="20261209230000 -0400" channel="TELEVEN">
+    <title lang="es">El noticiero - Emisión estelar (?)</title>
+    <category lang="es">Noticiero</category>
+  </programme>
+  <programme start="20261209230000 -0400" stop="20261210000000 -0400" channel="TELEVEN">
+    <title lang="es">Bono de noche (?)</title>
+    <category lang="es">Entretenimientos</category>
+  </programme>
+  <programme start="20261210000000 -0400" stop="20261210004500 -0400" channel="TELEVEN">
+    <title lang="es">No desista (?)</title>
+    <category lang="es">Religioso</category>
+  </programme>
+  <programme start="20261210004500 -0400" stop="20261210013000 -0400" channel="TELEVEN">
+    <title lang="es">Problemas y soluciones (?)</title>
+    <category lang="es">Religioso</category>
+  </programme>
+  <programme start="20261210013000 -0400" stop="20261210023000 -0400" channel="TELEVEN">
+    <title lang="es">El noticiero - Emisión meridiana (?)</title>
+    <category lang="es">Noticiero</category>
+  </programme>
+  <programme start="20261210023000 -0400" stop="20261210041500 -0400" channel="TELEVEN">
+    <title lang="es">Vitrina hoy (?)</title>
+    <category lang="es">Magazine</category>
+  </programme>
+  <programme start="20261210041500 -0400" stop="20261210050000 -0400" channel="TELEVEN">
+    <title lang="es">La bomba (?)</title>
+    <category lang="es">Magazine</category>
+  </programme>
+  <programme start="20261210050000 -0400" stop="20261210060000 -0400" channel="TELEVEN">
+    <title lang="es">Nacer contigo (?)</title>
+    <category lang="es">Telenovela</category>
+  </programme>
+  <programme start="20261210060000 -0400" stop="20261210083000 -0400" channel="TELEVEN">
+    <title lang="es">El noticiero - Primera emisión (?)</title>
+    <category lang="es">Noticiero</category>
+  </programme>
+  <programme start="20261210083000 -0400" stop="20261210090000 -0400" channel="TELEVEN">
+    <title lang="es">Palabra cierta (?)</title>
+    <category lang="es">Interés general</category>
+  </programme>
+  <programme start="20261210090000 -0400" stop="20261210110000 -0400" channel="TELEVEN">
+    <title lang="es">Vitrina hoy (?)</title>
+    <category lang="es">Magazine</category>
+  </programme>
+  <programme start="20261210110000 -0400" stop="20261210120000 -0400" channel="TELEVEN">
+    <title lang="es">La bomba (?)</title>
+    <category lang="es">Magazine</category>
+  </programme>
+  <programme start="20261210120000 -0400" stop="20261210130000 -0400" channel="TELEVEN">
+    <title lang="es">El noticiero</title>
+    <desc lang="es">Lo que necesitas para mantenerte bien informado de la manera más equilibrada e imparcial sobre el acontecer nacional y mundial. Cuenta con tres emisiones al día y avances informativos.(n)</desc>
+    <date>2000</date>
+    <category lang="es">Noticiero</category>
+    <category lang="es">Noticias</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/2600127.jpg" />
+    <country lang="es">Venezuela</country>
+  </programme>
+  <programme start="20261210130000 -0400" stop="20261210140000 -0400" channel="TELEVEN">
+    <title lang="es">Mi verdad oculta (?)</title>
+    <category lang="es">Telenovela</category>
+  </programme>
+  <programme start="20261210140000 -0400" stop="20261210150000 -0400" channel="TELEVEN">
+    <title lang="es">Trapos íntimos (?)</title>
+    <category lang="es">Telenovela</category>
+  </programme>
+  <programme start="20261210150000 -0400" stop="20261210160000 -0400" channel="TELEVEN">
+    <title lang="es">Lágrimas de justicia (?)</title>
+    <category lang="es">Drama</category>
+  </programme>
+  <programme start="20261210160000 -0400" stop="20261210170000 -0400" channel="TELEVEN">
+    <title lang="es">El buen doctor (?)</title>
+    <category lang="es">Drama</category>
+  </programme>
+  <programme start="20261210170000 -0400" stop="20261210180000 -0400" channel="TELEVEN">
+    <title lang="es">Lo que callamos las mujeres (?)</title>
+    <category lang="es">Drama</category>
+  </programme>
+  <programme start="20261210180000 -0400" stop="20261210190000 -0400" channel="TELEVEN">
+    <title lang="es">Se ha dicho (?)</title>
+    <category lang="es">Interés general</category>
+  </programme>
+  <programme start="20261210190000 -0400" stop="20261210200000 -0400" channel="TELEVEN">
+    <title lang="es">Tele deportes (?)</title>
+    <category lang="es">Deportivo</category>
+  </programme>
+  <programme start="20261210200000 -0400" stop="20261210210000 -0400" channel="TELEVEN">
+    <title lang="es">Gente como uno (?)</title>
+    <category lang="es">Cultural</category>
+  </programme>
+  <programme start="20261210210000 -0400" stop="20261210220000 -0400" channel="TELEVEN">
+    <title lang="es">Enfermeras (?)</title>
+    <category lang="es">Romántica</category>
+  </programme>
+  <programme start="20261210220000 -0400" stop="20261210230000 -0400" channel="TELEVEN">
+    <title lang="es">El noticiero - Emisión estelar (?)</title>
+    <category lang="es">Noticiero</category>
+  </programme>
+  <programme start="20261210230000 -0400" stop="20261211000000 -0400" channel="TELEVEN">
+    <title lang="es">Bono de noche (?)</title>
+    <category lang="es">Entretenimientos</category>
   </programme>
 </tv>
