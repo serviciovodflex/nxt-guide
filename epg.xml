@@ -49156,21 +49156,6 @@
       <value>6.0</value>
     </star-rating>
   </programme>
-  <programme start="20261226002000 -0600" stop="20261226011000 -0600" channel="UNIVERSAL CHANNEL MX">
-    <title lang="es">Maratón Chicago Fire</title>
-    <desc lang="es">No hay información disponible.(n)</desc>
-    <category lang="es">Drama</category>
-  </programme>
-  <programme start="20261226011000 -0600" stop="20261226020000 -0600" channel="UNIVERSAL CHANNEL MX">
-    <title lang="es">Chicago Fire</title>
-    <desc lang="es">No hay información disponible.(n)</desc>
-    <category lang="es">Drama</category>
-  </programme>
-  <programme start="20261226020000 -0600" stop="20261226025000 -0600" channel="UNIVERSAL CHANNEL MX">
-    <title lang="es">Chicago Fire</title>
-    <desc lang="es">No hay información disponible.(n)</desc>
-    <category lang="es">Drama</category>
-  </programme>
   <programme start="20261226025000 -0600" stop="20261226034000 -0600" channel="UNIVERSAL CHANNEL MX">
     <title lang="es">Chicago Fire</title>
     <desc lang="es">No hay información disponible.(n)</desc>
@@ -49296,8 +49281,18 @@
     <desc lang="es">No hay información disponible.(n)</desc>
     <category lang="es">Drama</category>
   </programme>
-  <programme start="20261226233000 -0600" stop="20261227020000 -0600" channel="UNIVERSAL CHANNEL MX">
+  <programme start="20261226233000 -0600" stop="20261227002000 -0600" channel="UNIVERSAL CHANNEL MX">
     <title lang="es">Maratón Chicago Fire</title>
+    <desc lang="es">No hay información disponible.(n)</desc>
+    <category lang="es">Drama</category>
+  </programme>
+  <programme start="20261227002000 -0600" stop="20261227011000 -0600" channel="UNIVERSAL CHANNEL MX">
+    <title lang="es">Maratón Chicago Fire</title>
+    <desc lang="es">No hay información disponible.(n)</desc>
+    <category lang="es">Drama</category>
+  </programme>
+  <programme start="20261227011000 -0600" stop="20261227020000 -0600" channel="UNIVERSAL CHANNEL MX">
+    <title lang="es">Chicago Fire</title>
     <desc lang="es">No hay información disponible.(n)</desc>
     <category lang="es">Drama</category>
   </programme>
@@ -49431,7 +49426,142 @@
     <desc lang="es">No hay información disponible.(n)</desc>
     <category lang="es">Drama</category>
   </programme>
-  <programme start="20261227233000 -0600" stop="20261228002000 -0600" channel="UNIVERSAL CHANNEL MX">
+  <programme start="20261227233000 -0600" stop="20261228020000 -0600" channel="UNIVERSAL CHANNEL MX">
+    <title lang="es">Maratón Chicago Fire</title>
+    <desc lang="es">No hay información disponible.(n)</desc>
+    <category lang="es">Drama</category>
+  </programme>
+  <programme start="20261228020000 -0600" stop="20261228025000 -0600" channel="UNIVERSAL CHANNEL MX">
+    <title lang="es">Chicago Fire</title>
+    <desc lang="es">No hay información disponible.(n)</desc>
+    <category lang="es">Drama</category>
+  </programme>
+  <programme start="20261228025000 -0600" stop="20261228034000 -0600" channel="UNIVERSAL CHANNEL MX">
+    <title lang="es">Chicago Fire</title>
+    <desc lang="es">No hay información disponible.(n)</desc>
+    <category lang="es">Drama</category>
+  </programme>
+  <programme start="20261228034000 -0600" stop="20261228043000 -0600" channel="UNIVERSAL CHANNEL MX">
+    <title lang="es">Chicago Fire</title>
+    <desc lang="es">No hay información disponible.(n)</desc>
+    <category lang="es">Drama</category>
+  </programme>
+  <programme start="20261228043000 -0600" stop="20261228051500 -0600" channel="UNIVERSAL CHANNEL MX">
+    <title lang="es">Chicago Fire</title>
+    <desc lang="es">No hay información disponible.(n)</desc>
+    <category lang="es">Drama</category>
+  </programme>
+  <programme start="20261228051500 -0600" stop="20261228060000 -0600" channel="UNIVERSAL CHANNEL MX">
+    <title lang="es">Chicago Fire</title>
+    <desc lang="es">No hay información disponible.(n)</desc>
+    <category lang="es">Drama</category>
+  </programme>
+  <programme start="20261228060000 -0600" stop="20261228065000 -0600" channel="UNIVERSAL CHANNEL MX">
+    <title lang="es">Maratón Chicago Fire</title>
+    <desc lang="es">No hay información disponible.(n)</desc>
+    <category lang="es">Drama</category>
+  </programme>
+  <programme start="20261228065000 -0600" stop="20261228074000 -0600" channel="UNIVERSAL CHANNEL MX">
+    <title lang="es">Maratón Chicago Fire</title>
+    <desc lang="es">No hay información disponible.(n)</desc>
+    <category lang="es">Drama</category>
+  </programme>
+  <programme start="20261228074000 -0600" stop="20261228083000 -0600" channel="UNIVERSAL CHANNEL MX">
+    <title lang="es">Maratón Chicago Fire</title>
+    <desc lang="es">No hay información disponible.(n)</desc>
+    <category lang="es">Drama</category>
+  </programme>
+  <programme start="20261228083000 -0600" stop="20261228092000 -0600" channel="UNIVERSAL CHANNEL MX">
+    <title lang="es">Maratón Chicago Fire</title>
+    <desc lang="es">No hay información disponible.(n)</desc>
+    <category lang="es">Drama</category>
+  </programme>
+  <programme start="20261228092000 -0600" stop="20261228101000 -0600" channel="UNIVERSAL CHANNEL MX">
+    <title lang="es">Maratón Chicago Fire</title>
+    <desc lang="es">No hay información disponible.(n)</desc>
+    <category lang="es">Drama</category>
+  </programme>
+  <programme start="20261228101000 -0600" stop="20261228110000 -0600" channel="UNIVERSAL CHANNEL MX">
+    <title lang="es">Maratón Chicago Fire</title>
+    <desc lang="es">No hay información disponible.(n)</desc>
+    <category lang="es">Drama</category>
+  </programme>
+  <programme start="20261228110000 -0600" stop="20261228115000 -0600" channel="UNIVERSAL CHANNEL MX">
+    <title lang="es">Maratón Chicago Fire</title>
+    <desc lang="es">No hay información disponible.(n)</desc>
+    <category lang="es">Drama</category>
+  </programme>
+  <programme start="20261228115000 -0600" stop="20261228124000 -0600" channel="UNIVERSAL CHANNEL MX">
+    <title lang="es">Maratón Chicago Fire</title>
+    <desc lang="es">No hay información disponible.(n)</desc>
+    <category lang="es">Drama</category>
+  </programme>
+  <programme start="20261228124000 -0600" stop="20261228133000 -0600" channel="UNIVERSAL CHANNEL MX">
+    <title lang="es">Maratón Chicago Fire</title>
+    <desc lang="es">No hay información disponible.(n)</desc>
+    <category lang="es">Drama</category>
+  </programme>
+  <programme start="20261228133000 -0600" stop="20261228142000 -0600" channel="UNIVERSAL CHANNEL MX">
+    <title lang="es">Maratón Chicago Fire</title>
+    <desc lang="es">No hay información disponible.(n)</desc>
+    <category lang="es">Drama</category>
+  </programme>
+  <programme start="20261228142000 -0600" stop="20261228151000 -0600" channel="UNIVERSAL CHANNEL MX">
+    <title lang="es">Maratón Chicago Fire</title>
+    <desc lang="es">No hay información disponible.(n)</desc>
+    <category lang="es">Drama</category>
+  </programme>
+  <programme start="20261228151000 -0600" stop="20261228160000 -0600" channel="UNIVERSAL CHANNEL MX">
+    <title lang="es">Maratón Chicago Fire</title>
+    <desc lang="es">No hay información disponible.(n)</desc>
+    <category lang="es">Drama</category>
+  </programme>
+  <programme start="20261228160000 -0600" stop="20261228165000 -0600" channel="UNIVERSAL CHANNEL MX">
+    <title lang="es">Maratón Chicago Fire</title>
+    <desc lang="es">No hay información disponible.(n)</desc>
+    <category lang="es">Drama</category>
+  </programme>
+  <programme start="20261228165000 -0600" stop="20261228174000 -0600" channel="UNIVERSAL CHANNEL MX">
+    <title lang="es">Maratón Chicago Fire</title>
+    <desc lang="es">No hay información disponible.(n)</desc>
+    <category lang="es">Drama</category>
+  </programme>
+  <programme start="20261228174000 -0600" stop="20261228183000 -0600" channel="UNIVERSAL CHANNEL MX">
+    <title lang="es">Maratón Chicago Fire</title>
+    <desc lang="es">No hay información disponible.(n)</desc>
+    <category lang="es">Drama</category>
+  </programme>
+  <programme start="20261228183000 -0600" stop="20261228192000 -0600" channel="UNIVERSAL CHANNEL MX">
+    <title lang="es">Maratón Chicago Fire</title>
+    <desc lang="es">No hay información disponible.(n)</desc>
+    <category lang="es">Drama</category>
+  </programme>
+  <programme start="20261228192000 -0600" stop="20261228201000 -0600" channel="UNIVERSAL CHANNEL MX">
+    <title lang="es">Maratón Chicago Fire</title>
+    <desc lang="es">No hay información disponible.(n)</desc>
+    <category lang="es">Drama</category>
+  </programme>
+  <programme start="20261228201000 -0600" stop="20261228210000 -0600" channel="UNIVERSAL CHANNEL MX">
+    <title lang="es">Maratón Chicago Fire</title>
+    <desc lang="es">No hay información disponible.(n)</desc>
+    <category lang="es">Drama</category>
+  </programme>
+  <programme start="20261228210000 -0600" stop="20261228215000 -0600" channel="UNIVERSAL CHANNEL MX">
+    <title lang="es">Maratón Chicago Fire</title>
+    <desc lang="es">No hay información disponible.(n)</desc>
+    <category lang="es">Drama</category>
+  </programme>
+  <programme start="20261228215000 -0600" stop="20261228224000 -0600" channel="UNIVERSAL CHANNEL MX">
+    <title lang="es">Maratón Chicago Fire</title>
+    <desc lang="es">No hay información disponible.(n)</desc>
+    <category lang="es">Drama</category>
+  </programme>
+  <programme start="20261228224000 -0600" stop="20261228233000 -0600" channel="UNIVERSAL CHANNEL MX">
+    <title lang="es">Maratón Chicago Fire</title>
+    <desc lang="es">No hay información disponible.(n)</desc>
+    <category lang="es">Drama</category>
+  </programme>
+  <programme start="20261228233000 -0600" stop="20261229002000 -0600" channel="UNIVERSAL CHANNEL MX">
     <title lang="es">Maratón Chicago Fire</title>
     <desc lang="es">No hay información disponible.(n)</desc>
     <category lang="es">Drama</category>
@@ -66101,21 +66231,6 @@ Repetición</title>
       <value>Guía parental sugerida</value>
     </rating>
   </programme>
-  <programme start="20261226100500 -0300" stop="20261226132000 -0300" channel="Combate.br">
-    <title lang="pt">Agora na TV</title>
-    <category lang="pt">Esporte</category>
-    <category lang="pt">Luta</category>
-  </programme>
-  <programme start="20261226132000 -0300" stop="20261226140500 -0300" channel="Combate.br">
-    <title lang="pt">Agora na TV</title>
-    <category lang="pt">Esporte</category>
-    <category lang="pt">Luta</category>
-  </programme>
-  <programme start="20261226140500 -0300" stop="20261226160000 -0300" channel="Combate.br">
-    <title lang="pt">Agora na TV</title>
-    <category lang="pt">Esporte</category>
-    <category lang="pt">Luta</category>
-  </programme>
   <programme start="20261226160000 -0300" stop="20261226190000 -0300" channel="Combate.br">
     <title lang="pt">Agora na TV</title>
     <category lang="pt">Esporte</category>
@@ -73803,19 +73918,15 @@ Repetición</title>
   </programme>
   <programme start="20261226000000 -0400" stop="20261226003000 -0400" channel="BYM SPORTS">
     <title lang="es">FIBA New Magazine (?)</title>
-    <category lang="es">Básquet</category>
   </programme>
   <programme start="20261226003000 -0400" stop="20261226010000 -0400" channel="BYM SPORTS">
-    <title lang="es">Invencible (?)</title>
-    <category lang="es">Deportivo</category>
+    <title lang="es">InvencibleEpisodio 5 (?)</title>
   </programme>
   <programme start="20261226010000 -0400" stop="20261226020000 -0400" channel="BYM SPORTS">
     <title lang="es">En la pista (?)</title>
-    <category lang="es">Automovilismo</category>
   </programme>
   <programme start="20261226020000 -0400" stop="20261226023000 -0400" channel="BYM SPORTS">
-    <title lang="es">Una mirada al pasado (?)</title>
-    <category lang="es">Béisbol</category>
+    <title lang="es">Una mirada al pasado - Jugadores entrete... (?)</title>
   </programme>
   <programme start="20261226023000 -0400" stop="20261226033000 -0400" channel="BYM SPORTS">
     <title lang="es">Total Combat Presents (?)</title>
@@ -73826,55 +73937,28 @@ Repetición</title>
     <category lang="es">Deportivo</category>
   </programme>
   <programme start="20261226040000 -0400" stop="20261226043000 -0400" channel="BYM SPORTS">
-    <title lang="es">Invincible</title>
-    <date>2000</date>
+    <title lang="es">Invincible (?)</title>
     <category lang="es">Deportivo</category>
-    <category lang="es">Deportes</category>
-    <icon src="http://www.reportv.com.ar/buscador/img/Programas/27184673.jpg" />
-    <episode-num system="onscreen">S4 E7</episode-num>
   </programme>
   <programme start="20261226043000 -0400" stop="20261226050000 -0400" channel="BYM SPORTS">
-    <title lang="es">50 Years of Sports</title>
-    <desc lang="es">Un programa deportivo para los amantes de las distintas disciplinas.(n)</desc>
-    <date>2000</date>
+    <title lang="es">50 Years of Sports (?)</title>
     <category lang="es">Deportivo</category>
-    <category lang="es">Deportes</category>
-    <icon src="http://www.reportv.com.ar/buscador/img/Programas/27184673.jpg" />
-    <episode-num system="onscreen">S5 E14</episode-num>
   </programme>
   <programme start="20261226050000 -0400" stop="20261226060000 -0400" channel="BYM SPORTS">
-    <title lang="es">The Power Sports</title>
-    <date>2000</date>
+    <title lang="es">The Power Sports (?)</title>
     <category lang="es">Deportivo</category>
-    <category lang="es">Deportes</category>
-    <icon src="http://www.reportv.com.ar/buscador/img/Programas/27184673.jpg" />
-    <episode-num system="onscreen">S1 E1</episode-num>
   </programme>
   <programme start="20261226060000 -0400" stop="20261226063000 -0400" channel="BYM SPORTS">
-    <title lang="es">The Iconic</title>
-    <desc lang="es">La serie ofrece un recorrido por los eventos, instituciones, clubes, jugadores y rivalidades más celebrados de la era moderna.(n)</desc>
-    <date>2000</date>
+    <title lang="es">The Iconic (?)</title>
     <category lang="es">Deportivo</category>
-    <category lang="es">Deportes</category>
-    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1991645082.jpg" />
-    <episode-num system="onscreen">S1 E2</episode-num>
   </programme>
   <programme start="20261226063000 -0400" stop="20261226070000 -0400" channel="BYM SPORTS">
-    <title lang="es">50 Years of Sport</title>
-    <date>2000</date>
+    <title lang="es">50 Years of Sport (?)</title>
     <category lang="es">Deportivo</category>
-    <category lang="es">Deportes</category>
-    <icon src="http://www.reportv.com.ar/buscador/img/Programas/27184673.jpg" />
-    <episode-num system="onscreen">S5 E2</episode-num>
   </programme>
   <programme start="20261226070000 -0400" stop="20261226073000 -0400" channel="BYM SPORTS">
-    <title lang="es">The Footballs Nations</title>
-    <desc lang="es">Toda la información que necesitas sobre la actualidad deportiva.(n)</desc>
-    <date>2000</date>
+    <title lang="es">The Footballs Nations (?)</title>
     <category lang="es">Deportivo</category>
-    <category lang="es">Deportes</category>
-    <icon src="http://www.reportv.com.ar/buscador/img/Programas/27184673.jpg" />
-    <episode-num system="onscreen">S2 E7</episode-num>
   </programme>
   <programme start="20261226073000 -0400" stop="20261226083000 -0400" channel="BYM SPORTS">
     <title lang="es">En la pista (?)</title>
@@ -73901,12 +73985,8 @@ Repetición</title>
     <category lang="es">Automovilismo</category>
   </programme>
   <programme start="20261226140000 -0400" stop="20261226143000 -0400" channel="BYM SPORTS">
-    <title lang="es">Juego cerrado</title>
-    <date>2025</date>
+    <title lang="es">Juego cerrado (?)</title>
     <category lang="es">Deportivo</category>
-    <category lang="es">Deportes</category>
-    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1949262091.jpg" />
-    <country lang="es">Venezuela</country>
   </programme>
   <programme start="20261226143000 -0400" stop="20261226152500 -0400" channel="BYM SPORTS">
     <title lang="es">A palo limpio (?)</title>
@@ -73921,58 +74001,169 @@ Repetición</title>
     <category lang="es">Béisbol</category>
   </programme>
   <programme start="20261226190000 -0400" stop="20261226200000 -0400" channel="BYM SPORTS">
-    <title lang="es">The Power Sports</title>
-    <date>2000</date>
+    <title lang="es">The Power Sports (?)</title>
     <category lang="es">Deportivo</category>
-    <category lang="es">Deportes</category>
-    <icon src="http://www.reportv.com.ar/buscador/img/Programas/27184673.jpg" />
-    <episode-num system="onscreen">S1 E1</episode-num>
   </programme>
   <programme start="20261226200000 -0400" stop="20261226210000 -0400" channel="BYM SPORTS">
     <title lang="es">Total Combat Presents (?)</title>
     <category lang="es">Lucha</category>
   </programme>
   <programme start="20261226210000 -0400" stop="20261226213000 -0400" channel="BYM SPORTS">
-    <title lang="es">Sport Woman</title>
-    <date>2000</date>
+    <title lang="es">Sport Woman (?)</title>
     <category lang="es">Deportivo</category>
-    <category lang="es">Deportes</category>
-    <icon src="http://www.reportv.com.ar/buscador/img/Programas/27184673.jpg" />
-    <episode-num system="onscreen">S1 E1</episode-num>
   </programme>
   <programme start="20261226213000 -0400" stop="20261226220000 -0400" channel="BYM SPORTS">
-    <title lang="es">The Footballs Nations</title>
-    <desc lang="es">Toda la información que necesitas sobre la actualidad deportiva.(n)</desc>
-    <date>2000</date>
+    <title lang="es">The Footballs Nations (?)</title>
     <category lang="es">Deportivo</category>
-    <category lang="es">Deportes</category>
-    <icon src="http://www.reportv.com.ar/buscador/img/Programas/27184673.jpg" />
-    <episode-num system="onscreen">S2 E8</episode-num>
   </programme>
   <programme start="20261226220000 -0400" stop="20261226223000 -0400" channel="BYM SPORTS">
-    <title lang="es">The Evolution of Sport</title>
-    <desc lang="es">Desde las reglas caóticas del fútbol hasta la gestión de las cargas de trabajo de la NBA y el trabajo solitario de los deportes individuales, la resistencia y los programas interminables moldean las competiciones modernas como pocas cosas.(n)</desc>
-    <date>2000</date>
+    <title lang="es">The Evolution of Sport (?)</title>
     <category lang="es">Deportivo</category>
-    <category lang="es">Deportes</category>
-    <icon src="http://www.reportv.com.ar/buscador/img/Programas/27184673.jpg" />
-    <episode-num system="onscreen">S1 E7</episode-num>
   </programme>
   <programme start="20261226223000 -0400" stop="20261226230000 -0400" channel="BYM SPORTS">
     <title lang="es">Football's Greatest (?)</title>
     <category lang="es">Fútbol</category>
   </programme>
   <programme start="20261226230000 -0400" stop="20261226233000 -0400" channel="BYM SPORTS">
-    <title lang="es">Sport Woman</title>
-    <date>2000</date>
+    <title lang="es">Sport Woman (?)</title>
     <category lang="es">Deportivo</category>
-    <category lang="es">Deportes</category>
-    <icon src="http://www.reportv.com.ar/buscador/img/Programas/27184673.jpg" />
-    <episode-num system="onscreen">S1 E1</episode-num>
   </programme>
   <programme start="20261226233000 -0400" stop="20261227000000 -0400" channel="BYM SPORTS">
     <title lang="es">The Front Row (?)</title>
     <category lang="es">Automovilismo</category>
+  </programme>
+  <programme start="20261227000000 -0400" stop="20261227003000 -0400" channel="BYM SPORTS">
+    <title lang="es">The Power Sports (?)</title>
+    <category lang="es">Deportivo</category>
+  </programme>
+  <programme start="20261227003000 -0400" stop="20261227013000 -0400" channel="BYM SPORTS">
+    <title lang="es">Total Combat Presents (?)</title>
+    <category lang="es">Lucha</category>
+  </programme>
+  <programme start="20261227013000 -0400" stop="20261227020000 -0400" channel="BYM SPORTS">
+    <title lang="es">Invincible (?)</title>
+    <category lang="es">Deportivo</category>
+  </programme>
+  <programme start="20261227020000 -0400" stop="20261227030000 -0400" channel="BYM SPORTS">
+    <title lang="es">Una mirada al pasado (?)</title>
+    <category lang="es">Béisbol</category>
+  </programme>
+  <programme start="20261227030000 -0400" stop="20261227033000 -0400" channel="BYM SPORTS">
+    <title lang="es">The Football Review (?)</title>
+    <category lang="es">Fútbol</category>
+  </programme>
+  <programme start="20261227033000 -0400" stop="20261227040000 -0400" channel="BYM SPORTS">
+    <title lang="es">The Footballs Nations (?)</title>
+    <category lang="es">Deportivo</category>
+  </programme>
+  <programme start="20261227040000 -0400" stop="20261227043000 -0400" channel="BYM SPORTS">
+    <title lang="es">The Iconic (?)</title>
+    <category lang="es">Deportivo</category>
+  </programme>
+  <programme start="20261227043000 -0400" stop="20261227050000 -0400" channel="BYM SPORTS">
+    <title lang="es">Una mirada al pasado (?)</title>
+    <category lang="es">Béisbol</category>
+  </programme>
+  <programme start="20261227050000 -0400" stop="20261227053000 -0400" channel="BYM SPORTS">
+    <title lang="es">Pure Outdoor</title>
+    <desc lang="es">Te presentamos lugares no solo alucinantes sino también adecuados para practicar los deportes más extremos.(n)</desc>
+    <date>2000</date>
+    <category lang="es">D.Extremos</category>
+    <category lang="es">Deportes</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/2650718.jpg" />
+    <country lang="es">Nueva Zelanda</country>
+  </programme>
+  <programme start="20261227053000 -0400" stop="20261227060000 -0400" channel="BYM SPORTS">
+    <title lang="es">The Iconic (?)</title>
+    <category lang="es">Deportivo</category>
+  </programme>
+  <programme start="20261227060000 -0400" stop="20261227063000 -0400" channel="BYM SPORTS">
+    <title lang="es">Invincible (?)</title>
+    <category lang="es">Deportivo</category>
+  </programme>
+  <programme start="20261227063000 -0400" stop="20261227070000 -0400" channel="BYM SPORTS">
+    <title lang="es">Pure Outdoor (?)</title>
+    <category lang="es">D.Extremos</category>
+  </programme>
+  <programme start="20261227070000 -0400" stop="20261227080000 -0400" channel="BYM SPORTS">
+    <title lang="es">En la pista (?)</title>
+    <category lang="es">Automovilismo</category>
+  </programme>
+  <programme start="20261227080000 -0400" stop="20261227083000 -0400" channel="BYM SPORTS">
+    <title lang="es">La firma por un sueño (?)</title>
+    <category lang="es">Documental</category>
+  </programme>
+  <programme start="20261227083000 -0400" stop="20261227120000 -0400" channel="BYM SPORTS">
+    <title lang="es">LVBP (?)</title>
+    <category lang="es">Béisbol</category>
+  </programme>
+  <programme start="20261227120000 -0400" stop="20261227123000 -0400" channel="BYM SPORTS">
+    <title lang="es">The Footballs Nations (?)</title>
+    <category lang="es">Deportivo</category>
+  </programme>
+  <programme start="20261227123000 -0400" stop="20261227130000 -0400" channel="BYM SPORTS">
+    <title lang="es">The Evolution of Sport (?)</title>
+    <category lang="es">Deportivo</category>
+  </programme>
+  <programme start="20261227130000 -0400" stop="20261227133000 -0400" channel="BYM SPORTS">
+    <title lang="es">Football's Greatest (?)</title>
+    <category lang="es">Fútbol</category>
+  </programme>
+  <programme start="20261227133000 -0400" stop="20261227140000 -0400" channel="BYM SPORTS">
+    <title lang="es">Sport Woman (?)</title>
+    <category lang="es">Deportivo</category>
+  </programme>
+  <programme start="20261227140000 -0400" stop="20261227143000 -0400" channel="BYM SPORTS">
+    <title lang="es">Invincible (?)</title>
+    <category lang="es">Deportivo</category>
+  </programme>
+  <programme start="20261227143000 -0400" stop="20261227150000 -0400" channel="BYM SPORTS">
+    <title lang="es">Pure Outdoor (?)</title>
+    <category lang="es">D.Extremos</category>
+  </programme>
+  <programme start="20261227150000 -0400" stop="20261227160000 -0400" channel="BYM SPORTS">
+    <title lang="es">Los nuestros son los campeones (?)</title>
+    <category lang="es">Especial</category>
+  </programme>
+  <programme start="20261227160000 -0400" stop="20261227163000 -0400" channel="BYM SPORTS">
+    <title lang="es">La firma por un sueño (?)</title>
+    <category lang="es">Documental</category>
+  </programme>
+  <programme start="20261227163000 -0400" stop="20261227170000 -0400" channel="BYM SPORTS">
+    <title lang="es">Antesala - LVBP (?)</title>
+    <category lang="es">Béisbol</category>
+  </programme>
+  <programme start="20261227170000 -0400" stop="20261227200000 -0400" channel="BYM SPORTS">
+    <title lang="es">LVBP (?)</title>
+    <category lang="es">Béisbol</category>
+  </programme>
+  <programme start="20261227200000 -0400" stop="20261227203000 -0400" channel="BYM SPORTS">
+    <title lang="es">The Evolution of Sport (?)</title>
+    <category lang="es">Deportivo</category>
+  </programme>
+  <programme start="20261227203000 -0400" stop="20261227210000 -0400" channel="BYM SPORTS">
+    <title lang="es">Football's Greatest (?)</title>
+    <category lang="es">Fútbol</category>
+  </programme>
+  <programme start="20261227210000 -0400" stop="20261227213000 -0400" channel="BYM SPORTS">
+    <title lang="es">Sport Woman (?)</title>
+    <category lang="es">Deportivo</category>
+  </programme>
+  <programme start="20261227213000 -0400" stop="20261227220000 -0400" channel="BYM SPORTS">
+    <title lang="es">Invincible (?)</title>
+    <category lang="es">Deportivo</category>
+  </programme>
+  <programme start="20261227220000 -0400" stop="20261227223000 -0400" channel="BYM SPORTS">
+    <title lang="es">The Iconic (?)</title>
+    <category lang="es">Deportivo</category>
+  </programme>
+  <programme start="20261227223000 -0400" stop="20261227233000 -0400" channel="BYM SPORTS">
+    <title lang="es">Los nuestros son los campeones (?)</title>
+    <category lang="es">Especial</category>
+  </programme>
+  <programme start="20261227233000 -0400" stop="20261228000000 -0400" channel="BYM SPORTS">
+    <title lang="es">Una mirada al pasado (?)</title>
+    <category lang="es">Béisbol</category>
   </programme>
   <programme start="20261226013000 -0600" stop="20261226020000 -0600" channel="AgrotendenciaTV.mx">
     <title lang="es">Cuaderno Agrario</title>
@@ -84581,88 +84772,227 @@ Repetición</title>
   </programme>
   <programme start="20261226133000 -0600" stop="20261226142500 -0600" channel="LoveNature">
     <title lang="es">América Latina salvaje</title>
-    <desc lang="es">No hay información disponible.(n)</desc>
+    <sub-title lang="es">El reino del oso de anteojos</sub-title>
+    <desc lang="es">Un recorrido por los lugares de Latinoamérica que tienen la mayor biodiversidad del mundo, con selvas, bosques y montañas por donde la vida se abre camino.(n)</desc>
+    <credits>
+      <actor>Paul McGann</actor>
+      <actor>Richard Kirby</actor>
+    </credits>
+    <date>2012</date>
     <category lang="es">Documental</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/10687202.jpg" />
   </programme>
   <programme start="20261226142500 -0600" stop="20261226152000 -0600" channel="LoveNature">
     <title lang="es">Cuentos salvajes de la granja</title>
-    <desc lang="es">No hay información disponible.(n)</desc>
+    <sub-title lang="es">Saltando a la vida</sub-title>
+    <desc lang="es">Muchas veces nos interesamos por el comportamientos de los animales salvajes y olvidamos a los domesticados. Una mirada a la vida cotidiana de los entrañables animales que viven en una granja de Inglaterra.(n)</desc>
+    <credits>
+      <actor>Hugh Bonneville</actor>
+      <actor>Tria Thalman</actor>
+    </credits>
+    <date>2020</date>
     <category lang="es">Documental</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/28526570.jpg" />
+    <country lang="es">Reino Unido</country>
   </programme>
   <programme start="20261226152000 -0600" stop="20261226161500 -0600" channel="LoveNature">
     <title lang="es">Cuentos salvajes de la granja</title>
-    <desc lang="es">No hay información disponible.(n)</desc>
+    <sub-title lang="es">El gran escape</sub-title>
+    <desc lang="es">Muchas veces nos interesamos por el comportamientos de los animales salvajes y olvidamos a los domesticados. Una mirada a la vida cotidiana de los entrañables animales que viven en una granja de Inglaterra.(n)</desc>
+    <credits>
+      <actor>Hugh Bonneville</actor>
+      <actor>Tria Thalman</actor>
+    </credits>
+    <date>2020</date>
     <category lang="es">Documental</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/28526570.jpg" />
+    <country lang="es">Reino Unido</country>
   </programme>
   <programme start="20261226161500 -0600" stop="20261226171000 -0600" channel="LoveNature">
     <title lang="es">Planeta extraño</title>
-    <desc lang="es">No hay información disponible.(n)</desc>
+    <sub-title lang="es">Mordidas de amor</sub-title>
+    <desc lang="es">Una serie documental sobre los animales marinos más extraños y el comercio que se realiza con ellos.(n)</desc>
+    <credits>
+      <actor>Ross Noble</actor>
+    </credits>
+    <date>2024</date>
     <category lang="es">Documental</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/47512190.jpg" />
+    <country lang="es">Australia</country>
   </programme>
   <programme start="20261226171000 -0600" stop="20261226180500 -0600" channel="LoveNature">
     <title lang="es">Planeta extraño</title>
-    <desc lang="es">No hay información disponible.(n)</desc>
+    <sub-title lang="es">Los años de exploración</sub-title>
+    <desc lang="es">Una serie documental sobre los animales marinos más extraños y el comercio que se realiza con ellos.(n)</desc>
+    <credits>
+      <actor>Ross Noble</actor>
+    </credits>
+    <date>2024</date>
     <category lang="es">Documental</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/47512190.jpg" />
+    <country lang="es">Australia</country>
   </programme>
   <programme start="20261226180500 -0600" stop="20261226190000 -0600" channel="LoveNature">
     <title lang="es">Planeta extraño</title>
-    <desc lang="es">No hay información disponible.(n)</desc>
+    <sub-title lang="es">Garras y consecuencias</sub-title>
+    <desc lang="es">Una serie documental sobre los animales marinos más extraños y el comercio que se realiza con ellos.(n)</desc>
+    <credits>
+      <actor>Ross Noble</actor>
+    </credits>
+    <date>2024</date>
     <category lang="es">Documental</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/47512190.jpg" />
+    <country lang="es">Australia</country>
   </programme>
   <programme start="20261226190000 -0600" stop="20261226195500 -0600" channel="LoveNature">
     <title lang="es">Planeta extraño</title>
-    <desc lang="es">No hay información disponible.(n)</desc>
+    <sub-title lang="es">Los indestructibles</sub-title>
+    <desc lang="es">Una serie documental sobre los animales marinos más extraños y el comercio que se realiza con ellos.(n)</desc>
+    <credits>
+      <actor>Ross Noble</actor>
+    </credits>
+    <date>2024</date>
     <category lang="es">Documental</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/47512190.jpg" />
+    <country lang="es">Australia</country>
   </programme>
   <programme start="20261226195500 -0600" stop="20261226205000 -0600" channel="LoveNature">
     <title lang="es">Un año salvaje en la Tierra</title>
-    <desc lang="es">No hay información disponible.(n)</desc>
+    <sub-title lang="es">Comienza el año</sub-title>
+    <desc lang="es">Descubra los eventos más espectaculares de migración, renacimiento y transformación del planeta.(n)</desc>
+    <credits>
+      <actor>Laura Carmichael</actor>
+      <actor>Daniella Ortega</actor>
+      <actor>Karina Holden</actor>
+      <actor>James Manfull</actor>
+    </credits>
+    <date>2020</date>
     <category lang="es">Documental</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/12898090.jpg" />
+    <country lang="es">Gran Bretaña</country>
   </programme>
   <programme start="20261226205000 -0600" stop="20261226214500 -0600" channel="LoveNature">
     <title lang="es">Un año salvaje en la Tierra</title>
-    <desc lang="es">No hay información disponible.(n)</desc>
+    <sub-title lang="es">Un tiempo de renovación</sub-title>
+    <desc lang="es">Descubra los eventos más espectaculares de migración, renacimiento y transformación del planeta.(n)</desc>
+    <credits>
+      <actor>Laura Carmichael</actor>
+      <actor>Daniella Ortega</actor>
+      <actor>Karina Holden</actor>
+      <actor>James Manfull</actor>
+    </credits>
+    <date>2020</date>
     <category lang="es">Documental</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/12898090.jpg" />
+    <country lang="es">Gran Bretaña</country>
   </programme>
   <programme start="20261226214500 -0600" stop="20261226224000 -0600" channel="LoveNature">
     <title lang="es">Un año salvaje en la Tierra</title>
-    <desc lang="es">No hay información disponible.(n)</desc>
+    <sub-title lang="es">Un tiempo de volatilidad</sub-title>
+    <desc lang="es">Descubra los eventos más espectaculares de migración, renacimiento y transformación del planeta.(n)</desc>
+    <credits>
+      <actor>Laura Carmichael</actor>
+      <actor>Daniella Ortega</actor>
+      <actor>Karina Holden</actor>
+      <actor>James Manfull</actor>
+    </credits>
+    <date>2020</date>
     <category lang="es">Documental</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/12898090.jpg" />
+    <country lang="es">Gran Bretaña</country>
   </programme>
   <programme start="20261226224000 -0600" stop="20261226233500 -0600" channel="LoveNature">
     <title lang="es">Planeta extraño</title>
-    <desc lang="es">No hay información disponible.(n)</desc>
+    <sub-title lang="es">Mordidas de amor</sub-title>
+    <desc lang="es">Una serie documental sobre los animales marinos más extraños y el comercio que se realiza con ellos.(n)</desc>
+    <credits>
+      <actor>Ross Noble</actor>
+    </credits>
+    <date>2024</date>
     <category lang="es">Documental</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/47512190.jpg" />
+    <country lang="es">Australia</country>
   </programme>
   <programme start="20261226233500 -0600" stop="20261227002500 -0600" channel="LoveNature">
     <title lang="es">Planeta extraño</title>
-    <desc lang="es">No hay información disponible.(n)</desc>
+    <sub-title lang="es">Los años de exploración</sub-title>
+    <desc lang="es">Una serie documental sobre los animales marinos más extraños y el comercio que se realiza con ellos.(n)</desc>
+    <credits>
+      <actor>Ross Noble</actor>
+    </credits>
+    <date>2024</date>
     <category lang="es">Documental</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/47512190.jpg" />
+    <country lang="es">Australia</country>
   </programme>
   <programme start="20261227002500 -0600" stop="20261227012000 -0600" channel="LoveNature">
     <title lang="es">Planeta extraño</title>
-    <desc lang="es">No hay información disponible.(n)</desc>
+    <sub-title lang="es">Garras y consecuencias</sub-title>
+    <desc lang="es">Una serie documental sobre los animales marinos más extraños y el comercio que se realiza con ellos.(n)</desc>
+    <credits>
+      <actor>Ross Noble</actor>
+    </credits>
+    <date>2024</date>
     <category lang="es">Documental</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/47512190.jpg" />
+    <country lang="es">Australia</country>
   </programme>
   <programme start="20261227012000 -0600" stop="20261227021500 -0600" channel="LoveNature">
     <title lang="es">Planeta extraño</title>
-    <desc lang="es">No hay información disponible.(n)</desc>
+    <sub-title lang="es">Los indestructibles</sub-title>
+    <desc lang="es">Una serie documental sobre los animales marinos más extraños y el comercio que se realiza con ellos.(n)</desc>
+    <credits>
+      <actor>Ross Noble</actor>
+    </credits>
+    <date>2024</date>
     <category lang="es">Documental</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/47512190.jpg" />
+    <country lang="es">Australia</country>
   </programme>
   <programme start="20261227021500 -0600" stop="20261227031000 -0600" channel="LoveNature">
     <title lang="es">Un año salvaje en la Tierra</title>
-    <desc lang="es">No hay información disponible.(n)</desc>
+    <sub-title lang="es">Comienza el año</sub-title>
+    <desc lang="es">Descubra los eventos más espectaculares de migración, renacimiento y transformación del planeta.(n)</desc>
+    <credits>
+      <actor>Laura Carmichael</actor>
+      <actor>Daniella Ortega</actor>
+      <actor>Karina Holden</actor>
+      <actor>James Manfull</actor>
+    </credits>
+    <date>2020</date>
     <category lang="es">Documental</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/12898090.jpg" />
+    <country lang="es">Gran Bretaña</country>
   </programme>
   <programme start="20261227031000 -0600" stop="20261227040500 -0600" channel="LoveNature">
     <title lang="es">Un año salvaje en la Tierra</title>
-    <desc lang="es">No hay información disponible.(n)</desc>
+    <sub-title lang="es">Un tiempo de renovación</sub-title>
+    <desc lang="es">Descubra los eventos más espectaculares de migración, renacimiento y transformación del planeta.(n)</desc>
+    <credits>
+      <actor>Laura Carmichael</actor>
+      <actor>Daniella Ortega</actor>
+      <actor>Karina Holden</actor>
+      <actor>James Manfull</actor>
+    </credits>
+    <date>2020</date>
     <category lang="es">Documental</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/12898090.jpg" />
+    <country lang="es">Gran Bretaña</country>
   </programme>
   <programme start="20261227040500 -0600" stop="20261227050000 -0600" channel="LoveNature">
     <title lang="es">Un año salvaje en la Tierra</title>
-    <desc lang="es">No hay información disponible.(n)</desc>
+    <sub-title lang="es">Un tiempo de volatilidad</sub-title>
+    <desc lang="es">Descubra los eventos más espectaculares de migración, renacimiento y transformación del planeta.(n)</desc>
+    <credits>
+      <actor>Laura Carmichael</actor>
+      <actor>Daniella Ortega</actor>
+      <actor>Karina Holden</actor>
+      <actor>James Manfull</actor>
+    </credits>
+    <date>2020</date>
     <category lang="es">Documental</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/12898090.jpg" />
+    <country lang="es">Gran Bretaña</country>
   </programme>
   <programme start="20261227050000 -0600" stop="20261227052500 -0600" channel="LoveNature">
     <title lang="es">Domadores de serpientes australianas: persecución letal</title>
@@ -84711,28 +85041,56 @@ Repetición</title>
   </programme>
   <programme start="20261227123500 -0600" stop="20261227133000 -0600" channel="LoveNature">
     <title lang="es">Guardianes de la naturaleza</title>
-    <desc lang="es">No hay información disponible.(n)</desc>
+    <sub-title lang="es">Primates pacíficos de Zambia</sub-title>
+    <desc lang="es">Dos jóvenes científicos trabajan día y noche recopilando datos sobre grandes depredadores, una actividad peligrosa que pone en peligro sus vidas. Mientras, un orfanato de elefantes está dando nuevas esperanzas a las crías rescatadas.(n)</desc>
+    <date>2018</date>
     <category lang="es">Documental</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/22884698.jpg" />
+    <country lang="es">Canadá</country>
   </programme>
   <programme start="20261227133000 -0600" stop="20261227142500 -0600" channel="LoveNature">
     <title lang="es">Guardianes de la naturaleza</title>
-    <desc lang="es">No hay información disponible.(n)</desc>
+    <sub-title lang="es">Juego de apareamiento</sub-title>
+    <desc lang="es">Dos jóvenes científicos trabajan día y noche recopilando datos sobre grandes depredadores, una actividad peligrosa que pone en peligro sus vidas. Mientras, un orfanato de elefantes está dando nuevas esperanzas a las crías rescatadas.(n)</desc>
+    <date>2018</date>
     <category lang="es">Documental</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/22884698.jpg" />
+    <country lang="es">Canadá</country>
   </programme>
   <programme start="20261227142500 -0600" stop="20261227152000 -0600" channel="LoveNature">
     <title lang="es">Guardianes de la naturaleza</title>
-    <desc lang="es">No hay información disponible.(n)</desc>
+    <sub-title lang="es">Operación rinoceronte</sub-title>
+    <desc lang="es">Dos jóvenes científicos trabajan día y noche recopilando datos sobre grandes depredadores, una actividad peligrosa que pone en peligro sus vidas. Mientras, un orfanato de elefantes está dando nuevas esperanzas a las crías rescatadas.(n)</desc>
+    <date>2018</date>
     <category lang="es">Documental</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/22884698.jpg" />
+    <country lang="es">Canadá</country>
   </programme>
   <programme start="20261227152000 -0600" stop="20261227161500 -0600" channel="LoveNature">
     <title lang="es">Zambia salvaje</title>
-    <desc lang="es">No hay información disponible.(n)</desc>
+    <sub-title lang="es">The Outcasts</sub-title>
+    <desc lang="es">En un rincón mágico de Zambia se encuentra un valle extraordinario, un lugar donde los animales más carismáticos de África viven hombro con hombro. Esta serie cuenta historias encantadoras sobre los personajes que llaman hogar a este lugar.(n)</desc>
+    <date>2018</date>
     <category lang="es">Documental</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/13976448.jpg" />
   </programme>
   <programme start="20261227161500 -0600" stop="20261227171000 -0600" channel="LoveNature">
     <title lang="es">Rescate en el Pacífico salvaje</title>
-    <desc lang="es">No hay información disponible.(n)</desc>
+    <sub-title lang="es">Una tortuga marina muy perdida</sub-title>
+    <desc lang="es">Siga al veterinario, Dr. Marty Haulena y su equipo de especialistas en cuidado animal, en los mares de Vancouver, Canadá, y en el Centro de Rescate de Mamíferos Marinos, mientras rescatan, rehabilitan y liberan animales icónicos del océano.(n)</desc>
+    <credits>
+      <actor>Dr Martin Haulena</actor>
+      <actor>Lindsaye Akhurst</actor>
+      <actor>Emily Johnson</actor>
+      <actor>Sion Cahoon</actor>
+      <actor>Mike Sheehan</actor>
+      <actor>Andrew Munger</actor>
+      <actor>Stephen Paniccia</actor>
+    </credits>
+    <date>2021</date>
     <category lang="es">Interés general</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/15282719.jpg" />
+    <country lang="es">Canadá</country>
   </programme>
   <programme start="20261227171000 -0600" stop="20261227180500 -0600" channel="LoveNature">
     <title lang="es">La legión de los tiburones</title>
@@ -84861,33 +85219,72 @@ Repetición</title>
   </programme>
   <programme start="20261228171000 -0600" stop="20261228180500 -0600" channel="LoveNature">
     <title lang="es">La legión de los tiburones</title>
-    <desc lang="es">No hay información disponible.(n)</desc>
+    <sub-title lang="es">Cuando los mundos se derrumban</sub-title>
+    <desc lang="es">Durante más de 400 millones de años, los tiburones han sobrevivido a algunos de los mayores cataclismos en la historia de la Tierra. El documental reimagina su historia como una saga épica de supervivencia.(n)</desc>
+    <date>2026</date>
     <category lang="es">Documental</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1998245246.jpg" />
   </programme>
   <programme start="20261228180500 -0600" stop="20261228190000 -0600" channel="LoveNature">
     <title lang="es">La legión de los tiburones</title>
-    <desc lang="es">No hay información disponible.(n)</desc>
+    <sub-title lang="es">Las grandes adaptaciones de los tiburones</sub-title>
+    <desc lang="es">Durante más de 400 millones de años, los tiburones han sobrevivido a algunos de los mayores cataclismos en la historia de la Tierra. El documental reimagina su historia como una saga épica de supervivencia.(n)</desc>
+    <date>2026</date>
     <category lang="es">Documental</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1998245246.jpg" />
   </programme>
   <programme start="20261228190000 -0600" stop="20261228195500 -0600" channel="LoveNature">
     <title lang="es">La legión de los tiburones</title>
-    <desc lang="es">No hay información disponible.(n)</desc>
+    <sub-title lang="es">El sexto cataclismo</sub-title>
+    <desc lang="es">Durante más de 400 millones de años, los tiburones han sobrevivido a algunos de los mayores cataclismos en la historia de la Tierra. El documental reimagina su historia como una saga épica de supervivencia.(n)</desc>
+    <date>2026</date>
     <category lang="es">Documental</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1998245246.jpg" />
   </programme>
   <programme start="20261228195500 -0600" stop="20261228205000 -0600" channel="LoveNature">
     <title lang="es">Un año salvaje en la Tierra</title>
-    <desc lang="es">No hay información disponible.(n)</desc>
+    <sub-title lang="es">Un tiempo de migración</sub-title>
+    <desc lang="es">Descubra los eventos más espectaculares de migración, renacimiento y transformación del planeta.(n)</desc>
+    <credits>
+      <actor>Laura Carmichael</actor>
+      <actor>Daniella Ortega</actor>
+      <actor>Karina Holden</actor>
+      <actor>James Manfull</actor>
+    </credits>
+    <date>2020</date>
     <category lang="es">Documental</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/12898090.jpg" />
+    <country lang="es">Gran Bretaña</country>
   </programme>
   <programme start="20261228205000 -0600" stop="20261228214500 -0600" channel="LoveNature">
     <title lang="es">Un año salvaje en la Tierra</title>
-    <desc lang="es">No hay información disponible.(n)</desc>
+    <sub-title lang="es">Un tiempo de activación</sub-title>
+    <desc lang="es">Descubra los eventos más espectaculares de migración, renacimiento y transformación del planeta.(n)</desc>
+    <credits>
+      <actor>Laura Carmichael</actor>
+      <actor>Daniella Ortega</actor>
+      <actor>Karina Holden</actor>
+      <actor>James Manfull</actor>
+    </credits>
+    <date>2020</date>
     <category lang="es">Documental</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/12898090.jpg" />
+    <country lang="es">Gran Bretaña</country>
   </programme>
   <programme start="20261228214500 -0600" stop="20261228224000 -0600" channel="LoveNature">
     <title lang="es">Un año salvaje en la Tierra</title>
-    <desc lang="es">No hay información disponible.(n)</desc>
+    <sub-title lang="es">Círculo completo</sub-title>
+    <desc lang="es">Descubra los eventos más espectaculares de migración, renacimiento y transformación del planeta.(n)</desc>
+    <credits>
+      <actor>Laura Carmichael</actor>
+      <actor>Daniella Ortega</actor>
+      <actor>Karina Holden</actor>
+      <actor>James Manfull</actor>
+    </credits>
+    <date>2020</date>
     <category lang="es">Documental</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/12898090.jpg" />
+    <country lang="es">Gran Bretaña</country>
   </programme>
   <programme start="20261228224000 -0600" stop="20261228233500 -0600" channel="LoveNature">
     <title lang="es">Rescate en el Pacífico salvaje</title>
@@ -84896,8 +85293,11 @@ Repetición</title>
   </programme>
   <programme start="20261228233500 -0600" stop="20261229002500 -0600" channel="LoveNature">
     <title lang="es">La legión de los tiburones</title>
-    <desc lang="es">No hay información disponible.(n)</desc>
+    <sub-title lang="es">Cuando los mundos se derrumban</sub-title>
+    <desc lang="es">Durante más de 400 millones de años, los tiburones han sobrevivido a algunos de los mayores cataclismos en la historia de la Tierra. El documental reimagina su historia como una saga épica de supervivencia.(n)</desc>
+    <date>2026</date>
     <category lang="es">Documental</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1998245246.jpg" />
   </programme>
   <programme start="20261225161500 -0300" stop="20261225170500 -0300" channel="NationalGeographicWild.es">
     <title lang="es">Mara: el renacer de la Sabana</title>
@@ -132871,13 +133271,13 @@ En Vivo</title>
     </rating>
   </programme>
   <programme start="20261225160000 -0300" stop="20261225164500 -0300" channel="CGTN Español">
-    <title lang="es">El proyector</title>
+    <title lang="es">El proyector (?)</title>
     <desc lang="es">Acérquese a la vida de la China antigua y moderna a través de las producciones dramáticas de CGTN-Español. La combinación perfecta de historia y ficción chinas en la pantalla de su televisor.(n)</desc>
     <category lang="es">Drama</category>
     <icon src="https://e01-elmundo.uecdn.es/television/programacion-tv/img/v2/programas/b2/37447858.png" />
   </programme>
   <programme start="20261225164500 -0300" stop="20261225173000 -0300" channel="CGTN Español">
-    <title lang="es">El proyector</title>
+    <title lang="es">El proyector (?)</title>
     <desc lang="es">Acérquese a la vida de la China antigua y moderna a través de las producciones dramáticas de CGTN-Español. La combinación perfecta de historia y ficción chinas en la pantalla de su televisor.(n)</desc>
     <category lang="es">Drama</category>
     <icon src="https://e01-elmundo.uecdn.es/television/programacion-tv/img/v2/programas/b2/37447858.png" />
@@ -132905,12 +133305,8 @@ En Vivo</title>
     </rating>
   </programme>
   <programme start="20261225183000 -0300" stop="20261225190000 -0300" channel="CGTN Español">
-    <title lang="es">Así es China</title>
+    <title lang="es">Así es China (?)</title>
     <desc lang="es">Programa que realiza una presentación completa de China. Se muestra la cultura y la historia de todos los sectores y etnias del país, la vida cotidiana, las condiciones y costumbres locales, el desarrollo económico y la educación de todos los sectores sociales.(n)</desc>
-    <credits>
-      <director>Sun Lei</director>
-    </credits>
-    <date>2008</date>
     <category lang="es">Magazines</category>
     <icon src="https://e01-elmundo.uecdn.es/television/programacion-tv/img/v2/programas/78/35683192.png" />
   </programme>
@@ -132951,9 +133347,8 @@ En Vivo</title>
     <icon src="https://e01-elmundo.uecdn.es/television/programacion-tv/img/v2/programas/5c/37447772.png" />
   </programme>
   <programme start="20261225210000 -0300" stop="20261225213000 -0300" channel="CGTN Español">
-    <title lang="es">Mirada económica</title>
+    <title lang="es">Mirada económica (?)</title>
     <desc lang="es">Invita a expertos chinos en asuntos de los países hispanohablantes y a analistas de esos países para que den a conocer sus opiniones y visiones acerca de los temas de contingencia.(n)</desc>
-    <date>2025</date>
     <category lang="es">Sin clasificar</category>
     <icon src="https://e01-elmundo.uecdn.es/television/programacion-tv/img/v2/programas/82/20000130.png" />
   </programme>
@@ -132967,13 +133362,13 @@ En Vivo</title>
     </rating>
   </programme>
   <programme start="20261225220000 -0300" stop="20261225224500 -0300" channel="CGTN Español">
-    <title lang="es">El proyector</title>
+    <title lang="es">El proyector (?)</title>
     <desc lang="es">Acérquese a la vida de la China antigua y moderna a través de las producciones dramáticas de CGTN-Español. La combinación perfecta de historia y ficción chinas en la pantalla de su televisor.(n)</desc>
     <category lang="es">Drama</category>
     <icon src="https://e01-elmundo.uecdn.es/television/programacion-tv/img/v2/programas/b2/37447858.png" />
   </programme>
   <programme start="20261225224500 -0300" stop="20261225233000 -0300" channel="CGTN Español">
-    <title lang="es">El proyector</title>
+    <title lang="es">El proyector (?)</title>
     <desc lang="es">Acérquese a la vida de la China antigua y moderna a través de las producciones dramáticas de CGTN-Español. La combinación perfecta de historia y ficción chinas en la pantalla de su televisor.(n)</desc>
     <category lang="es">Drama</category>
     <icon src="https://e01-elmundo.uecdn.es/television/programacion-tv/img/v2/programas/b2/37447858.png" />
@@ -133001,12 +133396,8 @@ En Vivo</title>
     </rating>
   </programme>
   <programme start="20261226003000 -0300" stop="20261226010000 -0300" channel="CGTN Español">
-    <title lang="es">Así es China</title>
+    <title lang="es">Así es China (?)</title>
     <desc lang="es">Programa que realiza una presentación completa de China. Se muestra la cultura y la historia de todos los sectores y etnias del país, la vida cotidiana, las condiciones y costumbres locales, el desarrollo económico y la educación de todos los sectores sociales.(n)</desc>
-    <credits>
-      <director>Sun Lei</director>
-    </credits>
-    <date>2008</date>
     <category lang="es">Magazines</category>
     <icon src="https://e01-elmundo.uecdn.es/television/programacion-tv/img/v2/programas/78/35683192.png" />
   </programme>
@@ -133040,20 +133431,19 @@ En Vivo</title>
     <icon src="https://e01-elmundo.uecdn.es/television/programacion-tv/img/v2/programas/5c/37447772.png" />
   </programme>
   <programme start="20261226030000 -0300" stop="20261226033000 -0300" channel="CGTN Español">
-    <title lang="es">Mirada económica</title>
+    <title lang="es">Mirada económica (?)</title>
     <desc lang="es">Invita a expertos chinos en asuntos de los países hispanohablantes y a analistas de esos países para que den a conocer sus opiniones y visiones acerca de los temas de contingencia.(n)</desc>
-    <date>2025</date>
     <category lang="es">Sin clasificar</category>
     <icon src="https://e01-elmundo.uecdn.es/television/programacion-tv/img/v2/programas/82/20000130.png" />
   </programme>
   <programme start="20261226033000 -0300" stop="20261226041500 -0300" channel="CGTN Español">
-    <title lang="es">El proyector</title>
+    <title lang="es">El proyector (?)</title>
     <desc lang="es">Acérquese a la vida de la China antigua y moderna a través de las producciones dramáticas de CGTN-Español. La combinación perfecta de historia y ficción chinas en la pantalla de su televisor.(n)</desc>
     <category lang="es">Drama</category>
     <icon src="https://e01-elmundo.uecdn.es/television/programacion-tv/img/v2/programas/b2/37447858.png" />
   </programme>
   <programme start="20261226041500 -0300" stop="20261226050000 -0300" channel="CGTN Español">
-    <title lang="es">El proyector</title>
+    <title lang="es">El proyector (?)</title>
     <desc lang="es">Acérquese a la vida de la China antigua y moderna a través de las producciones dramáticas de CGTN-Español. La combinación perfecta de historia y ficción chinas en la pantalla de su televisor.(n)</desc>
     <category lang="es">Drama</category>
     <icon src="https://e01-elmundo.uecdn.es/television/programacion-tv/img/v2/programas/b2/37447858.png" />
@@ -133087,12 +133477,8 @@ En Vivo</title>
     </rating>
   </programme>
   <programme start="20261226063000 -0300" stop="20261226070000 -0300" channel="CGTN Español">
-    <title lang="es">Así es China</title>
+    <title lang="es">Así es China (?)</title>
     <desc lang="es">Programa que realiza una presentación completa de China. Se muestra la cultura y la historia de todos los sectores y etnias del país, la vida cotidiana, las condiciones y costumbres locales, el desarrollo económico y la educación de todos los sectores sociales.(n)</desc>
-    <credits>
-      <director>Sun Lei</director>
-    </credits>
-    <date>2008</date>
     <category lang="es">Magazines</category>
     <icon src="https://e01-elmundo.uecdn.es/television/programacion-tv/img/v2/programas/78/35683192.png" />
   </programme>
@@ -133120,9 +133506,8 @@ En Vivo</title>
     <icon src="https://e01-elmundo.uecdn.es/television/programacion-tv/img/v2/programas/ca/37447882.png" />
   </programme>
   <programme start="20261226083000 -0300" stop="20261226090000 -0300" channel="CGTN Español">
-    <title lang="es">Mirada económica</title>
+    <title lang="es">Mirada económica (?)</title>
     <desc lang="es">Invita a expertos chinos en asuntos de los países hispanohablantes y a analistas de esos países para que den a conocer sus opiniones y visiones acerca de los temas de contingencia.(n)</desc>
-    <date>2025</date>
     <category lang="es">Sin clasificar</category>
     <icon src="https://e01-elmundo.uecdn.es/television/programacion-tv/img/v2/programas/82/20000130.png" />
   </programme>
@@ -133142,13 +133527,13 @@ En Vivo</title>
     </rating>
   </programme>
   <programme start="20261226100000 -0300" stop="20261226104500 -0300" channel="CGTN Español">
-    <title lang="es">El proyector</title>
+    <title lang="es">El proyector (?)</title>
     <desc lang="es">Acérquese a la vida de la China antigua y moderna a través de las producciones dramáticas de CGTN-Español. La combinación perfecta de historia y ficción chinas en la pantalla de su televisor.(n)</desc>
     <category lang="es">Drama</category>
     <icon src="https://e01-elmundo.uecdn.es/television/programacion-tv/img/v2/programas/b2/37447858.png" />
   </programme>
   <programme start="20261226104500 -0300" stop="20261226113000 -0300" channel="CGTN Español">
-    <title lang="es">El proyector</title>
+    <title lang="es">El proyector (?)</title>
     <desc lang="es">Acérquese a la vida de la China antigua y moderna a través de las producciones dramáticas de CGTN-Español. La combinación perfecta de historia y ficción chinas en la pantalla de su televisor.(n)</desc>
     <category lang="es">Drama</category>
     <icon src="https://e01-elmundo.uecdn.es/television/programacion-tv/img/v2/programas/b2/37447858.png" />
@@ -133176,12 +133561,8 @@ En Vivo</title>
     </rating>
   </programme>
   <programme start="20261226123000 -0300" stop="20261226130000 -0300" channel="CGTN Español">
-    <title lang="es">Así es China</title>
+    <title lang="es">Así es China (?)</title>
     <desc lang="es">Programa que realiza una presentación completa de China. Se muestra la cultura y la historia de todos los sectores y etnias del país, la vida cotidiana, las condiciones y costumbres locales, el desarrollo económico y la educación de todos los sectores sociales.(n)</desc>
-    <credits>
-      <director>Sun Lei</director>
-    </credits>
-    <date>2008</date>
     <category lang="es">Magazines</category>
     <icon src="https://e01-elmundo.uecdn.es/television/programacion-tv/img/v2/programas/78/35683192.png" />
   </programme>
@@ -133218,9 +133599,8 @@ En Vivo</title>
     <icon src="https://e01-elmundo.uecdn.es/television/programacion-tv/img/v2/programas/5c/37447772.png" />
   </programme>
   <programme start="20261226150000 -0300" stop="20261226153000 -0300" channel="CGTN Español">
-    <title lang="es">Mirada económica</title>
+    <title lang="es">Mirada económica (?)</title>
     <desc lang="es">Invita a expertos chinos en asuntos de los países hispanohablantes y a analistas de esos países para que den a conocer sus opiniones y visiones acerca de los temas de contingencia.(n)</desc>
-    <date>2025</date>
     <category lang="es">Sin clasificar</category>
     <icon src="https://e01-elmundo.uecdn.es/television/programacion-tv/img/v2/programas/82/20000130.png" />
   </programme>
@@ -133234,13 +133614,13 @@ En Vivo</title>
     </rating>
   </programme>
   <programme start="20261226160000 -0300" stop="20261226164500 -0300" channel="CGTN Español">
-    <title lang="es">El proyector</title>
+    <title lang="es">El proyector (?)</title>
     <desc lang="es">Acérquese a la vida de la China antigua y moderna a través de las producciones dramáticas de CGTN-Español. La combinación perfecta de historia y ficción chinas en la pantalla de su televisor.(n)</desc>
     <category lang="es">Drama</category>
     <icon src="https://e01-elmundo.uecdn.es/television/programacion-tv/img/v2/programas/b2/37447858.png" />
   </programme>
   <programme start="20261226164500 -0300" stop="20261226173000 -0300" channel="CGTN Español">
-    <title lang="es">El proyector</title>
+    <title lang="es">El proyector (?)</title>
     <desc lang="es">Acérquese a la vida de la China antigua y moderna a través de las producciones dramáticas de CGTN-Español. La combinación perfecta de historia y ficción chinas en la pantalla de su televisor.(n)</desc>
     <category lang="es">Drama</category>
     <icon src="https://e01-elmundo.uecdn.es/television/programacion-tv/img/v2/programas/b2/37447858.png" />
@@ -133268,12 +133648,8 @@ En Vivo</title>
     </rating>
   </programme>
   <programme start="20261226183000 -0300" stop="20261226190000 -0300" channel="CGTN Español">
-    <title lang="es">Así es China</title>
+    <title lang="es">Así es China (?)</title>
     <desc lang="es">Programa que realiza una presentación completa de China. Se muestra la cultura y la historia de todos los sectores y etnias del país, la vida cotidiana, las condiciones y costumbres locales, el desarrollo económico y la educación de todos los sectores sociales.(n)</desc>
-    <credits>
-      <director>Sun Lei</director>
-    </credits>
-    <date>2008</date>
     <category lang="es">Magazines</category>
     <icon src="https://e01-elmundo.uecdn.es/television/programacion-tv/img/v2/programas/78/35683192.png" />
   </programme>
@@ -133330,13 +133706,13 @@ En Vivo</title>
     </rating>
   </programme>
   <programme start="20261226220000 -0300" stop="20261226224500 -0300" channel="CGTN Español">
-    <title lang="es">El proyector</title>
+    <title lang="es">El proyector (?)</title>
     <desc lang="es">Acérquese a la vida de la China antigua y moderna a través de las producciones dramáticas de CGTN-Español. La combinación perfecta de historia y ficción chinas en la pantalla de su televisor.(n)</desc>
     <category lang="es">Drama</category>
     <icon src="https://e01-elmundo.uecdn.es/television/programacion-tv/img/v2/programas/b2/37447858.png" />
   </programme>
   <programme start="20261226224500 -0300" stop="20261226233000 -0300" channel="CGTN Español">
-    <title lang="es">El proyector</title>
+    <title lang="es">El proyector (?)</title>
     <desc lang="es">Acérquese a la vida de la China antigua y moderna a través de las producciones dramáticas de CGTN-Español. La combinación perfecta de historia y ficción chinas en la pantalla de su televisor.(n)</desc>
     <category lang="es">Drama</category>
     <icon src="https://e01-elmundo.uecdn.es/television/programacion-tv/img/v2/programas/b2/37447858.png" />
@@ -133364,12 +133740,8 @@ En Vivo</title>
     </rating>
   </programme>
   <programme start="20261227003000 -0300" stop="20261227010000 -0300" channel="CGTN Español">
-    <title lang="es">Así es China</title>
+    <title lang="es">Así es China (?)</title>
     <desc lang="es">Programa que realiza una presentación completa de China. Se muestra la cultura y la historia de todos los sectores y etnias del país, la vida cotidiana, las condiciones y costumbres locales, el desarrollo económico y la educación de todos los sectores sociales.(n)</desc>
-    <credits>
-      <director>Sun Lei</director>
-    </credits>
-    <date>2008</date>
     <category lang="es">Magazines</category>
     <icon src="https://e01-elmundo.uecdn.es/television/programacion-tv/img/v2/programas/78/35683192.png" />
   </programme>
@@ -133410,13 +133782,13 @@ En Vivo</title>
     <icon src="https://e01-elmundo.uecdn.es/television/programacion-tv/img/v2/programas/02/37044226.png" />
   </programme>
   <programme start="20261227033000 -0300" stop="20261227041500 -0300" channel="CGTN Español">
-    <title lang="es">El proyector</title>
+    <title lang="es">El proyector (?)</title>
     <desc lang="es">Acérquese a la vida de la China antigua y moderna a través de las producciones dramáticas de CGTN-Español. La combinación perfecta de historia y ficción chinas en la pantalla de su televisor.(n)</desc>
     <category lang="es">Drama</category>
     <icon src="https://e01-elmundo.uecdn.es/television/programacion-tv/img/v2/programas/b2/37447858.png" />
   </programme>
   <programme start="20261227041500 -0300" stop="20261227050000 -0300" channel="CGTN Español">
-    <title lang="es">El proyector</title>
+    <title lang="es">El proyector (?)</title>
     <desc lang="es">Acérquese a la vida de la China antigua y moderna a través de las producciones dramáticas de CGTN-Español. La combinación perfecta de historia y ficción chinas en la pantalla de su televisor.(n)</desc>
     <category lang="es">Drama</category>
     <icon src="https://e01-elmundo.uecdn.es/television/programacion-tv/img/v2/programas/b2/37447858.png" />
@@ -133450,12 +133822,8 @@ En Vivo</title>
     </rating>
   </programme>
   <programme start="20261227063000 -0300" stop="20261227070000 -0300" channel="CGTN Español">
-    <title lang="es">Así es China</title>
+    <title lang="es">Así es China (?)</title>
     <desc lang="es">Programa que realiza una presentación completa de China. Se muestra la cultura y la historia de todos los sectores y etnias del país, la vida cotidiana, las condiciones y costumbres locales, el desarrollo económico y la educación de todos los sectores sociales.(n)</desc>
-    <credits>
-      <director>Sun Lei</director>
-    </credits>
-    <date>2008</date>
     <category lang="es">Magazines</category>
     <icon src="https://e01-elmundo.uecdn.es/television/programacion-tv/img/v2/programas/78/35683192.png" />
   </programme>
@@ -133505,13 +133873,13 @@ En Vivo</title>
     </rating>
   </programme>
   <programme start="20261227100000 -0300" stop="20261227104500 -0300" channel="CGTN Español">
-    <title lang="es">El proyector</title>
+    <title lang="es">El proyector (?)</title>
     <desc lang="es">Acérquese a la vida de la China antigua y moderna a través de las producciones dramáticas de CGTN-Español. La combinación perfecta de historia y ficción chinas en la pantalla de su televisor.(n)</desc>
     <category lang="es">Drama</category>
     <icon src="https://e01-elmundo.uecdn.es/television/programacion-tv/img/v2/programas/b2/37447858.png" />
   </programme>
   <programme start="20261227104500 -0300" stop="20261227113000 -0300" channel="CGTN Español">
-    <title lang="es">El proyector</title>
+    <title lang="es">El proyector (?)</title>
     <desc lang="es">Acérquese a la vida de la China antigua y moderna a través de las producciones dramáticas de CGTN-Español. La combinación perfecta de historia y ficción chinas en la pantalla de su televisor.(n)</desc>
     <category lang="es">Drama</category>
     <icon src="https://e01-elmundo.uecdn.es/television/programacion-tv/img/v2/programas/b2/37447858.png" />
@@ -133539,12 +133907,8 @@ En Vivo</title>
     </rating>
   </programme>
   <programme start="20261227123000 -0300" stop="20261227130000 -0300" channel="CGTN Español">
-    <title lang="es">Así es China</title>
+    <title lang="es">Así es China (?)</title>
     <desc lang="es">Programa que realiza una presentación completa de China. Se muestra la cultura y la historia de todos los sectores y etnias del país, la vida cotidiana, las condiciones y costumbres locales, el desarrollo económico y la educación de todos los sectores sociales.(n)</desc>
-    <credits>
-      <director>Sun Lei</director>
-    </credits>
-    <date>2008</date>
     <category lang="es">Magazines</category>
     <icon src="https://e01-elmundo.uecdn.es/television/programacion-tv/img/v2/programas/78/35683192.png" />
   </programme>
@@ -159240,14 +159604,8 @@ En Vivo</title>
   </programme>
   <programme start="20261226094500 -0600" stop="20261226103000 -0600" channel="ImagenTv.mx">
     <title lang="es">Imagen noticias</title>
-    <desc lang="es">Nacho Lozano presenta un noticiero para quienes ya saben lo que ocurrió en el día, pero quieren valorar los acontecimientos, cuestionarlos y debatirlos.(n)</desc>
-    <credits>
-      <actor>Nacho Lozano</actor>
-    </credits>
-    <date>2000</date>
+    <desc lang="es">No hay información disponible.(n)</desc>
     <category lang="es">Noticiero</category>
-    <icon src="http://www.reportv.com.ar/buscador/img/Programas/9881259.jpg" />
-    <country lang="es">México</country>
   </programme>
   <programme start="20261226103000 -0600" stop="20261226120000 -0600" channel="ImagenTv.mx">
     <title lang="es">Sale el sol para todos</title>
@@ -159261,63 +159619,18 @@ En Vivo</title>
   </programme>
   <programme start="20261226140000 -0600" stop="20261226150000 -0600" channel="ImagenTv.mx">
     <title lang="es">Imagen noticias</title>
-    <desc lang="es">Crystal Mendívil es la titular de este noticiero dinámico, fresco e innovador, dirigido a todas las generaciones que hoy ven televisión pero también comparten y viralizan todo aquello que les causa impacto.(n)</desc>
-    <credits>
-      <actor>Crystal Mendyvil</actor>
-    </credits>
-    <date>2023</date>
+    <desc lang="es">No hay información disponible.(n)</desc>
     <category lang="es">Noticiero</category>
-    <icon src="http://www.reportv.com.ar/buscador/img/Programas/27461019.jpg" />
-    <country lang="es">México</country>
   </programme>
   <programme start="20261226150000 -0600" stop="20261226164500 -0600" channel="ImagenTv.mx">
     <title lang="es">Las 4 bodas de Marisol</title>
-    <desc lang="es">Marisol, una estrella de cine, está a punto de casarse con el director de su última película. Pero la ceremonia nupcial es interrumpida por tres hombres que afirman estar comprometidos con la actriz.(n)</desc>
-    <credits>
-      <actor>Ángel Álvarez</actor>
-      <actor>Blaki</actor>
-      <actor>Pedro Porcel</actor>
-      <actor>Emilio Gutiérrez Caba</actor>
-      <actor>Mercedes Borqué</actor>
-      <actor>Isabel Garcés</actor>
-      <actor>José Orjas</actor>
-      <actor>Daniel Martín</actor>
-      <actor>Jean-Claude Pascal</actor>
-      <actor>González Marisol</actor>
-      <actor>Axel Darna</actor>
-      <actor>Eric Chapman</actor>
-      <actor>Emiliano Redondo</actor>
-      <actor>Francisco Camoiras</actor>
-      <actor>José María Caffarel</actor>
-      <actor>Luis Lucia</actor>
-      <actor>Manuel J Goyanes</actor>
-      <actor>Fernando García de la Vega</actor>
-      <actor>Alfonso Paso</actor>
-      <actor>Manuel Ruiz Castillo</actor>
-    </credits>
-    <date>1967</date>
+    <desc lang="es">No hay información disponible.(n)</desc>
     <category lang="es">Comedia</category>
-    <icon src="http://www.reportv.com.ar/buscador/img/Programas/889707475.jpg" />
-    <country lang="es">España</country>
   </programme>
   <programme start="20261226164500 -0600" stop="20261226183000 -0600" channel="ImagenTv.mx">
     <title lang="es">El falso heredero</title>
-    <desc lang="es">Un joven huérfano es explotado por un ladrón, pero se hace amigo de la joven a quien debía robar y consigue una oportunidad para cambiar su vida.(n)</desc>
-    <credits>
-      <actor>Joselito</actor>
-      <actor>Sara García</actor>
-      <actor>Blanca Sánchez</actor>
-      <actor>Ángel Garasa</actor>
-      <actor>Miguel Ángel Álvarez</actor>
-      <actor>Fernando Luján</actor>
-      <actor>Miguel Morayta</actor>
-      <actor>Gonzalo Elvira</actor>
-      <actor>Cesáreo González</actor>
-    </credits>
-    <date>1966</date>
+    <desc lang="es">No hay información disponible.(n)</desc>
     <category lang="es">Comedia</category>
-    <icon src="http://www.reportv.com.ar/buscador/img/Programas/13130994.jpg" />
-    <country lang="es">España</country>
   </programme>
   <programme start="20261226183000 -0600" stop="20261226200000 -0600" channel="ImagenTv.mx">
     <title lang="es">Lo mejor de Rocío a tu lado</title>
@@ -174252,13 +174565,8 @@ Repetición</title>
     <category lang="es">Musical</category>
   </programme>
   <programme start="20261226050000 -0400" stop="20261226060000 -0400" channel="CANAL I">
-    <title lang="es">Somos música</title>
-    <desc lang="es">Disfruta la mejor música en este segmento especial, el cual te presenta una lista de reproducción con los temas más populares del momento en una gran variedad de géneros, así como también algunos clásicos.(n)</desc>
-    <date>2000</date>
+    <title lang="es">Somos música (?)</title>
     <category lang="es">Musical</category>
-    <category lang="es">Musicales</category>
-    <icon src="http://www.reportv.com.ar/buscador/img/Programas/3686117.jpg" />
-    <country lang="es">Venezuela</country>
   </programme>
   <programme start="20261226060000 -0400" stop="20261226060500 -0400" channel="CANAL I">
     <title lang="es">Himno Nacional (?)</title>
@@ -174474,19 +174782,15 @@ Repetición</title>
   </programme>
   <programme start="20261226000000 -0400" stop="20261226000400 -0400" channel="GLOBOVISION">
     <title lang="es">Himno Nacional (?)</title>
-    <category lang="es">Cultural</category>
   </programme>
   <programme start="20261226000400 -0400" stop="20261226010000 -0400" channel="GLOBOVISION">
     <title lang="es">Noticias Globovisión (?)</title>
-    <category lang="es">Noticiero</category>
   </programme>
   <programme start="20261226010000 -0400" stop="20261226020000 -0400" channel="GLOBOVISION">
     <title lang="es">Brújula internacional (?)</title>
-    <category lang="es">Periodístico</category>
   </programme>
   <programme start="20261226020000 -0400" stop="20261226023000 -0400" channel="GLOBOVISION">
     <title lang="es">Noticias Globovisión - Economía (?)</title>
-    <category lang="es">Economía</category>
   </programme>
   <programme start="20261226023000 -0400" stop="20261226030000 -0400" channel="GLOBOVISION">
     <title lang="es">Noticias Globovisión</title>
@@ -174569,34 +174873,16 @@ Repetición</title>
     <category lang="es">Interés general</category>
   </programme>
   <programme start="20261226140000 -0400" stop="20261226143000 -0400" channel="GLOBOVISION">
-    <title lang="es">Programa especial</title>
-    <desc lang="es">Contenido audiovisual especial.(n)</desc>
-    <date>2017</date>
+    <title lang="es">Programa especial (?)</title>
     <category lang="es">Interés general</category>
-    <category lang="es">Variedades</category>
-    <icon src="http://www.reportv.com.ar/buscador/img/Programas/9382997.jpg" />
-    <country lang="es">Uruguay</country>
   </programme>
   <programme start="20261226143000 -0400" stop="20261226150000 -0400" channel="GLOBOVISION">
-    <title lang="es">Ecoprácticas</title>
-    <desc lang="es">Un espacio que genera contenidos sobre acciones de entidades públicas y civiles relacionadas al medio ambiente además de dar propuestas para que el ciudadano común se incorpore al uso racional y defensa del Ambiente.(n)</desc>
-    <credits>
-      <actor>Fernando Jáuregui</actor>
-    </credits>
-    <date>2000</date>
+    <title lang="es">Ecoprácticas (?)</title>
     <category lang="es">Interés general</category>
-    <category lang="es">Variedades</category>
-    <icon src="http://www.reportv.com.ar/buscador/img/Programas/14137361.jpg" />
-    <country lang="es">Venezuela</country>
   </programme>
   <programme start="20261226150000 -0400" stop="20261226153000 -0400" channel="GLOBOVISION">
-    <title lang="es">Vista mundo</title>
-    <desc lang="es">Programa cultural, educativo, informativo y de opinión que consta con las siguientes secciones: Qué pasa en el mundo, Arte, Cultura y Entretenimiento, Cosas de hoy, Espectáculo en el mundo, Efemérides y muchas secciones más.(n)</desc>
-    <date>2019</date>
+    <title lang="es">Vista mundo (?)</title>
     <category lang="es">Interés general</category>
-    <category lang="es">Variedades</category>
-    <icon src="http://www.reportv.com.ar/buscador/img/Programas/14138149.jpg" />
-    <country lang="es">Venezuela</country>
   </programme>
   <programme start="20261226153000 -0400" stop="20261226160000 -0400" channel="GLOBOVISION">
     <title lang="es">Entre pistones (?)</title>
@@ -174635,20 +174921,148 @@ Repetición</title>
     <category lang="es">Interés general</category>
   </programme>
   <programme start="20261226210000 -0400" stop="20261226220000 -0400" channel="GLOBOVISION">
-    <title lang="es">Noticias Globovisión</title>
-    <desc lang="es">Otra perspectiva del acontecer diario es presentada por Globovisión, ofreciéndole a Usted un complemento que le permitirá obtener una visión aún más amplia de la noticia.(n)</desc>
-    <credits>
-      <actor>Franzi's Torrealba</actor>
-    </credits>
-    <date>2000</date>
+    <title lang="es">Noticias Globovisión (?)</title>
     <category lang="es">Noticiero</category>
-    <category lang="es">Noticias</category>
-    <icon src="http://www.reportv.com.ar/buscador/img/Programas/14047661.jpg" />
-    <country lang="es">Venezuela</country>
   </programme>
   <programme start="20261226220000 -0400" stop="20261227000000 -0400" channel="GLOBOVISION">
     <title lang="es">Sábado en la noche (?)</title>
     <category lang="es">Entretenimientos</category>
+  </programme>
+  <programme start="20261227000000 -0400" stop="20261227000400 -0400" channel="GLOBOVISION">
+    <title lang="es">Himno Nacional (?)</title>
+    <category lang="es">Cultural</category>
+  </programme>
+  <programme start="20261227000400 -0400" stop="20261227010000 -0400" channel="GLOBOVISION">
+    <title lang="es">Noticias Globovisión (?)</title>
+    <category lang="es">Noticiero</category>
+  </programme>
+  <programme start="20261227010000 -0400" stop="20261227013000 -0400" channel="GLOBOVISION">
+    <title lang="es">Biografías (?)</title>
+    <category lang="es">Biográfico</category>
+  </programme>
+  <programme start="20261227013000 -0400" stop="20261227020000 -0400" channel="GLOBOVISION">
+    <title lang="es">Nanovedades (?)</title>
+    <category lang="es">Interés general</category>
+  </programme>
+  <programme start="20261227020000 -0400" stop="20261227040000 -0400" channel="GLOBOVISION">
+    <title lang="es">Sábado en la noche (?)</title>
+    <category lang="es">Entretenimientos</category>
+  </programme>
+  <programme start="20261227040000 -0400" stop="20261227043000 -0400" channel="GLOBOVISION">
+    <title lang="es">Cambiaron al mundo (?)</title>
+    <category lang="es">Interés general</category>
+  </programme>
+  <programme start="20261227043000 -0400" stop="20261227050000 -0400" channel="GLOBOVISION">
+    <title lang="es">Ecoprácticas (?)</title>
+    <category lang="es">Interés general</category>
+  </programme>
+  <programme start="20261227050000 -0400" stop="20261227060000 -0400" channel="GLOBOVISION">
+    <title lang="es">Noticias Globovisión Estelar (?)</title>
+    <category lang="es">Noticiero</category>
+  </programme>
+  <programme start="20261227060000 -0400" stop="20261227060400 -0400" channel="GLOBOVISION">
+    <title lang="es">Himno Nacional (?)</title>
+    <category lang="es">Cultural</category>
+  </programme>
+  <programme start="20261227060400 -0400" stop="20261227063000 -0400" channel="GLOBOVISION">
+    <title lang="es">Otra visión (?)</title>
+    <category lang="es">Interés general</category>
+  </programme>
+  <programme start="20261227063000 -0400" stop="20261227073000 -0400" channel="GLOBOVISION">
+    <title lang="es">Dios es noticia (?)</title>
+    <category lang="es">Religioso</category>
+  </programme>
+  <programme start="20261227073000 -0400" stop="20261227093000 -0400" channel="GLOBOVISION">
+    <title lang="es">Entre noticias (?)</title>
+    <category lang="es">Cultural</category>
+  </programme>
+  <programme start="20261227093000 -0400" stop="20261227100000 -0400" channel="GLOBOVISION">
+    <title lang="es">Noticias Globovisión (?)</title>
+    <category lang="es">Noticiero</category>
+  </programme>
+  <programme start="20261227100000 -0400" stop="20261227110000 -0400" channel="GLOBOVISION">
+    <title lang="es">Dios es noticia (?)</title>
+    <category lang="es">Religioso</category>
+  </programme>
+  <programme start="20261227110000 -0400" stop="20261227120000 -0400" channel="GLOBOVISION">
+    <title lang="es">Análisis situacional (?)</title>
+    <category lang="es">Periodístico</category>
+  </programme>
+  <programme start="20261227120000 -0400" stop="20261227130000 -0400" channel="GLOBOVISION">
+    <title lang="es">Noticias Globovisión (?)</title>
+    <category lang="es">Noticiero</category>
+  </programme>
+  <programme start="20261227130000 -0400" stop="20261227133000 -0400" channel="GLOBOVISION">
+    <title lang="es">Programa especial (?)</title>
+    <category lang="es">Interés general</category>
+  </programme>
+  <programme start="20261227133000 -0400" stop="20261227140000 -0400" channel="GLOBOVISION">
+    <title lang="es">Fiesta de la alabanza (?)</title>
+    <category lang="es">Variedades</category>
+  </programme>
+  <programme start="20261227140000 -0400" stop="20261227143000 -0400" channel="GLOBOVISION">
+    <title lang="es">Otra visión (?)</title>
+    <category lang="es">Interés general</category>
+  </programme>
+  <programme start="20261227143000 -0400" stop="20261227150000 -0400" channel="GLOBOVISION">
+    <title lang="es">Entre pistones (?)</title>
+    <category lang="es">Automovilismo</category>
+  </programme>
+  <programme start="20261227150000 -0400" stop="20261227153000 -0400" channel="GLOBOVISION">
+    <title lang="es">Resumen - Deportes GV (?)</title>
+    <category lang="es">Deportivo</category>
+  </programme>
+  <programme start="20261227153000 -0400" stop="20261227160000 -0400" channel="GLOBOVISION">
+    <title lang="es">Noticias Globovisión (?)</title>
+    <category lang="es">Noticiero</category>
+  </programme>
+  <programme start="20261227160000 -0400" stop="20261227163000 -0400" channel="GLOBOVISION">
+    <title lang="es">Ampliamente (?)</title>
+    <category lang="es">Noticiero</category>
+  </programme>
+  <programme start="20261227163000 -0400" stop="20261227170000 -0400" channel="GLOBOVISION">
+    <title lang="es">Mundo condominios (?)</title>
+    <category lang="es">Interés general</category>
+  </programme>
+  <programme start="20261227170000 -0400" stop="20261227173000 -0400" channel="GLOBOVISION">
+    <title lang="es">Biografías (?)</title>
+    <category lang="es">Biográfico</category>
+  </programme>
+  <programme start="20261227173000 -0400" stop="20261227180000 -0400" channel="GLOBOVISION">
+    <title lang="es">La hora clave (?)</title>
+    <category lang="es">Entrevista</category>
+  </programme>
+  <programme start="20261227180000 -0400" stop="20261227183000 -0400" channel="GLOBOVISION">
+    <title lang="es">Noticias Globovisión (?)</title>
+    <category lang="es">Noticiero</category>
+  </programme>
+  <programme start="20261227183000 -0400" stop="20261227190000 -0400" channel="GLOBOVISION">
+    <title lang="es">Jesús pregunta (?)</title>
+    <category lang="es">Religioso</category>
+  </programme>
+  <programme start="20261227190000 -0400" stop="20261227193000 -0400" channel="GLOBOVISION">
+    <title lang="es">Viva la gaita (?)</title>
+    <category lang="es">Especial</category>
+  </programme>
+  <programme start="20261227193000 -0400" stop="20261227200000 -0400" channel="GLOBOVISION">
+    <title lang="es">Embajadas y embajadores (?)</title>
+    <category lang="es">Entrevista</category>
+  </programme>
+  <programme start="20261227200000 -0400" stop="20261227210000 -0400" channel="GLOBOVISION">
+    <title lang="es">Análisis situacional (?)</title>
+    <category lang="es">Periodístico</category>
+  </programme>
+  <programme start="20261227210000 -0400" stop="20261227220000 -0400" channel="GLOBOVISION">
+    <title lang="es">Noticias Globovisión (?)</title>
+    <category lang="es">Noticiero</category>
+  </programme>
+  <programme start="20261227220000 -0400" stop="20261227230000 -0400" channel="GLOBOVISION">
+    <title lang="es">Entrevistas con Tony Carrasco (?)</title>
+    <category lang="es">Entrevista</category>
+  </programme>
+  <programme start="20261227230000 -0400" stop="20261228000000 -0400" channel="GLOBOVISION">
+    <title lang="es">Noticias Globovisión (?)</title>
+    <category lang="es">Noticiero</category>
   </programme>
   <programme start="20261226004500 -0400" stop="20261226023000 -0400" channel="IVC">
     <title lang="es">Five Gold Rings</title>
@@ -174912,56 +175326,28 @@ Repetición</title>
     <country lang="es">Venezuela</country>
   </programme>
   <programme start="20261226000000 -0400" stop="20261226000500 -0400" channel="SHOWVEN TV">
-    <title lang="es">Himno nacional de la República Bolivariana de Venezuela</title>
-    <date>2000</date>
-    <category lang="es">Interés general</category>
-    <category lang="es">Musicales</category>
-    <icon src="http://www.reportv.com.ar/buscador/img/Programas/13525169.jpg" />
-    <country lang="es">Venezuela</country>
+    <title lang="es">Himno nacional de la República Bolivari... (?)</title>
   </programme>
   <programme start="20261226000500 -0400" stop="20261226010000 -0400" channel="SHOWVEN TV">
-    <title lang="es">ShowVen música</title>
-    <date>2000</date>
-    <category lang="es">Musical</category>
-    <category lang="es">Musicales</category>
-    <icon src="http://www.reportv.com.ar/buscador/img/Programas/27678365.jpg" />
-    <country lang="es">Venezuela</country>
+    <title lang="es">ShowVen música (?)</title>
   </programme>
   <programme start="20261226010000 -0400" stop="20261226020000 -0400" channel="SHOWVEN TV">
     <title lang="es">ShowVen música (?)</title>
-    <category lang="es">Musical</category>
   </programme>
   <programme start="20261226020000 -0400" stop="20261226030000 -0400" channel="SHOWVEN TV">
-    <title lang="es">ShowVen música</title>
-    <date>2000</date>
-    <category lang="es">Musical</category>
-    <category lang="es">Musicales</category>
-    <icon src="http://www.reportv.com.ar/buscador/img/Programas/27678365.jpg" />
-    <country lang="es">Venezuela</country>
+    <title lang="es">ShowVen música (?)</title>
   </programme>
   <programme start="20261226030000 -0400" stop="20261226040000 -0400" channel="SHOWVEN TV">
-    <title lang="es">ShowVen música</title>
-    <date>2000</date>
+    <title lang="es">ShowVen música (?)</title>
     <category lang="es">Musical</category>
-    <category lang="es">Musicales</category>
-    <icon src="http://www.reportv.com.ar/buscador/img/Programas/27678365.jpg" />
-    <country lang="es">Venezuela</country>
   </programme>
   <programme start="20261226040000 -0400" stop="20261226050000 -0400" channel="SHOWVEN TV">
-    <title lang="es">ShowVen música</title>
-    <date>2000</date>
+    <title lang="es">ShowVen música (?)</title>
     <category lang="es">Musical</category>
-    <category lang="es">Musicales</category>
-    <icon src="http://www.reportv.com.ar/buscador/img/Programas/27678365.jpg" />
-    <country lang="es">Venezuela</country>
   </programme>
   <programme start="20261226050000 -0400" stop="20261226060000 -0400" channel="SHOWVEN TV">
-    <title lang="es">ShowVen música</title>
-    <date>2000</date>
+    <title lang="es">ShowVen música (?)</title>
     <category lang="es">Musical</category>
-    <category lang="es">Musicales</category>
-    <icon src="http://www.reportv.com.ar/buscador/img/Programas/27678365.jpg" />
-    <country lang="es">Venezuela</country>
   </programme>
   <programme start="20261226060000 -0400" stop="20261226060500 -0400" channel="SHOWVEN TV">
     <title lang="es">Himno nacional de la República Bolivariana de Venezuela (?)</title>
@@ -174984,12 +175370,8 @@ Repetición</title>
     <category lang="es">Musical</category>
   </programme>
   <programme start="20261226100000 -0400" stop="20261226110000 -0400" channel="SHOWVEN TV">
-    <title lang="es">ShowVen música</title>
-    <date>2000</date>
+    <title lang="es">ShowVen música (?)</title>
     <category lang="es">Musical</category>
-    <category lang="es">Musicales</category>
-    <icon src="http://www.reportv.com.ar/buscador/img/Programas/27678365.jpg" />
-    <country lang="es">Venezuela</country>
   </programme>
   <programme start="20261226110000 -0400" stop="20261226120000 -0400" channel="SHOWVEN TV">
     <title lang="es">ShowVen música (?)</title>
@@ -175043,21 +175425,121 @@ Repetición</title>
     <title lang="es">ShowVen música (?)</title>
     <category lang="es">Musical</category>
   </programme>
+  <programme start="20261227000000 -0400" stop="20261227000500 -0400" channel="SHOWVEN TV">
+    <title lang="es">Himno nacional de la República Bolivariana de Venezuela (?)</title>
+    <category lang="es">Interés general</category>
+  </programme>
+  <programme start="20261227000500 -0400" stop="20261227010000 -0400" channel="SHOWVEN TV">
+    <title lang="es">ShowVen música (?)</title>
+    <category lang="es">Musical</category>
+  </programme>
+  <programme start="20261227010000 -0400" stop="20261227020000 -0400" channel="SHOWVEN TV">
+    <title lang="es">ShowVen música (?)</title>
+    <category lang="es">Musical</category>
+  </programme>
+  <programme start="20261227020000 -0400" stop="20261227030000 -0400" channel="SHOWVEN TV">
+    <title lang="es">ShowVen música (?)</title>
+    <category lang="es">Musical</category>
+  </programme>
+  <programme start="20261227030000 -0400" stop="20261227040000 -0400" channel="SHOWVEN TV">
+    <title lang="es">ShowVen música (?)</title>
+    <category lang="es">Musical</category>
+  </programme>
+  <programme start="20261227040000 -0400" stop="20261227050000 -0400" channel="SHOWVEN TV">
+    <title lang="es">ShowVen música (?)</title>
+    <category lang="es">Musical</category>
+  </programme>
+  <programme start="20261227050000 -0400" stop="20261227060000 -0400" channel="SHOWVEN TV">
+    <title lang="es">ShowVen música (?)</title>
+    <category lang="es">Musical</category>
+  </programme>
+  <programme start="20261227060000 -0400" stop="20261227060500 -0400" channel="SHOWVEN TV">
+    <title lang="es">Himno nacional de la República Bolivariana de Venezuela (?)</title>
+    <category lang="es">Interés general</category>
+  </programme>
+  <programme start="20261227060500 -0400" stop="20261227070000 -0400" channel="SHOWVEN TV">
+    <title lang="es">ShowVen música (?)</title>
+    <category lang="es">Musical</category>
+  </programme>
+  <programme start="20261227070000 -0400" stop="20261227080000 -0400" channel="SHOWVEN TV">
+    <title lang="es">ShowVen música (?)</title>
+    <category lang="es">Musical</category>
+  </programme>
+  <programme start="20261227080000 -0400" stop="20261227090000 -0400" channel="SHOWVEN TV">
+    <title lang="es">ShowVen música (?)</title>
+    <category lang="es">Musical</category>
+  </programme>
+  <programme start="20261227090000 -0400" stop="20261227100000 -0400" channel="SHOWVEN TV">
+    <title lang="es">ShowVen música (?)</title>
+    <category lang="es">Musical</category>
+  </programme>
+  <programme start="20261227100000 -0400" stop="20261227110000 -0400" channel="SHOWVEN TV">
+    <title lang="es">ShowVen música (?)</title>
+    <category lang="es">Musical</category>
+  </programme>
+  <programme start="20261227110000 -0400" stop="20261227120000 -0400" channel="SHOWVEN TV">
+    <title lang="es">ShowVen música (?)</title>
+    <category lang="es">Musical</category>
+  </programme>
+  <programme start="20261227120000 -0400" stop="20261227130000 -0400" channel="SHOWVEN TV">
+    <title lang="es">ShowVen música (?)</title>
+    <category lang="es">Musical</category>
+  </programme>
+  <programme start="20261227130000 -0400" stop="20261227140000 -0400" channel="SHOWVEN TV">
+    <title lang="es">ShowVen música (?)</title>
+    <category lang="es">Musical</category>
+  </programme>
+  <programme start="20261227140000 -0400" stop="20261227150000 -0400" channel="SHOWVEN TV">
+    <title lang="es">ShowVen música (?)</title>
+    <category lang="es">Musical</category>
+  </programme>
+  <programme start="20261227150000 -0400" stop="20261227160000 -0400" channel="SHOWVEN TV">
+    <title lang="es">ShowVen música (?)</title>
+    <category lang="es">Musical</category>
+  </programme>
+  <programme start="20261227160000 -0400" stop="20261227170000 -0400" channel="SHOWVEN TV">
+    <title lang="es">ShowVen música (?)</title>
+    <category lang="es">Musical</category>
+  </programme>
+  <programme start="20261227170000 -0400" stop="20261227180000 -0400" channel="SHOWVEN TV">
+    <title lang="es">ShowVen música (?)</title>
+    <category lang="es">Musical</category>
+  </programme>
+  <programme start="20261227180000 -0400" stop="20261227190000 -0400" channel="SHOWVEN TV">
+    <title lang="es">ShowVen música (?)</title>
+    <category lang="es">Musical</category>
+  </programme>
+  <programme start="20261227190000 -0400" stop="20261227200000 -0400" channel="SHOWVEN TV">
+    <title lang="es">ShowVen música (?)</title>
+    <category lang="es">Musical</category>
+  </programme>
+  <programme start="20261227200000 -0400" stop="20261227210000 -0400" channel="SHOWVEN TV">
+    <title lang="es">ShowVen música (?)</title>
+    <category lang="es">Musical</category>
+  </programme>
+  <programme start="20261227210000 -0400" stop="20261227220000 -0400" channel="SHOWVEN TV">
+    <title lang="es">ShowVen música (?)</title>
+    <category lang="es">Musical</category>
+  </programme>
+  <programme start="20261227220000 -0400" stop="20261227230000 -0400" channel="SHOWVEN TV">
+    <title lang="es">ShowVen música (?)</title>
+    <category lang="es">Musical</category>
+  </programme>
+  <programme start="20261227230000 -0400" stop="20261228000000 -0400" channel="SHOWVEN TV">
+    <title lang="es">ShowVen música (?)</title>
+    <category lang="es">Musical</category>
+  </programme>
   <programme start="20261226000000 -0400" stop="20261226004500 -0400" channel="TELEVEN">
     <title lang="es">No desista (?)</title>
-    <category lang="es">Religioso</category>
   </programme>
   <programme start="20261226004500 -0400" stop="20261226013000 -0400" channel="TELEVEN">
     <title lang="es">Problemas y soluciones (?)</title>
-    <category lang="es">Religioso</category>
   </programme>
   <programme start="20261226013000 -0400" stop="20261226023000 -0400" channel="TELEVEN">
     <title lang="es">Escándalos Venezuela (?)</title>
-    <category lang="es">Interés general</category>
   </programme>
   <programme start="20261226023000 -0400" stop="20261226041500 -0400" channel="TELEVEN">
     <title lang="es">Vitrina hoy (?)</title>
-    <category lang="es">Magazine</category>
   </programme>
   <programme start="20261226041500 -0400" stop="20261226050000 -0400" channel="TELEVEN">
     <title lang="es">La bomba (?)</title>
@@ -175126,5 +175608,105 @@ Repetición</title>
   <programme start="20261226220000 -0400" stop="20261227000000 -0400" channel="TELEVEN">
     <title lang="es">El extra (?)</title>
     <category lang="es">Comedia</category>
+  </programme>
+  <programme start="20261227000000 -0400" stop="20261227004500 -0400" channel="TELEVEN">
+    <title lang="es">No desista (?)</title>
+    <category lang="es">Religioso</category>
+  </programme>
+  <programme start="20261227004500 -0400" stop="20261227013000 -0400" channel="TELEVEN">
+    <title lang="es">Problemas y soluciones (?)</title>
+    <category lang="es">Religioso</category>
+  </programme>
+  <programme start="20261227013000 -0400" stop="20261227023000 -0400" channel="TELEVEN">
+    <title lang="es">Escándalos Venezuela (?)</title>
+    <category lang="es">Interés general</category>
+  </programme>
+  <programme start="20261227023000 -0400" stop="20261227041500 -0400" channel="TELEVEN">
+    <title lang="es">Vitrina hoy (?)</title>
+    <category lang="es">Magazine</category>
+  </programme>
+  <programme start="20261227041500 -0400" stop="20261227050000 -0400" channel="TELEVEN">
+    <title lang="es">La bomba (?)</title>
+    <category lang="es">Magazine</category>
+  </programme>
+  <programme start="20261227050000 -0400" stop="20261227060000 -0400" channel="TELEVEN">
+    <title lang="es">Nacer contigo (?)</title>
+    <category lang="es">Telenovela</category>
+  </programme>
+  <programme start="20261227060000 -0400" stop="20261227070000 -0400" channel="TELEVEN">
+    <title lang="es">Los Pitufos (?)</title>
+    <category lang="es">Infantil</category>
+  </programme>
+  <programme start="20261227070000 -0400" stop="20261227073000 -0400" channel="TELEVEN">
+    <title lang="es">Santa Misa dominical (?)</title>
+    <category lang="es">Religioso</category>
+  </programme>
+  <programme start="20261227073000 -0400" stop="20261227083000 -0400" channel="TELEVEN">
+    <title lang="es">Consentidos estrellas (?)</title>
+    <category lang="es">Infantil</category>
+  </programme>
+  <programme start="20261227083000 -0400" stop="20261227090000 -0400" channel="TELEVEN">
+    <title lang="es">Palabra cierta</title>
+    <desc lang="es">El espacio, conducido por Miguel Zambrano, se enfoca en el desarrollo de liderazgo, crecimiento personal, inteligencia emocional y herramientas prácticas para el día a día. Entrevistas con especialistas y análisis de temas como finanzas,.(n)</desc>
+    <credits>
+      <actor>Miguel Zambrano</actor>
+    </credits>
+    <date>2026</date>
+    <category lang="es">Interés general</category>
+    <category lang="es">Variedades</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/28847446.jpg" />
+    <country lang="es">Venezuela</country>
+  </programme>
+  <programme start="20261227090000 -0400" stop="20261227100000 -0400" channel="TELEVEN">
+    <title lang="es">Se ha dicho</title>
+    <desc lang="es">Es un programa donde los participantes vendrán a contar su historia, buscarán ayuda a sus problemas y se educará a la audiencia sobre una variedad de temas relacionados con el Derecho.(n)</desc>
+    <credits>
+      <actor>Mónica Fernández</actor>
+    </credits>
+    <date>2014</date>
+    <category lang="es">Interés general</category>
+    <category lang="es">Variedades</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/8697417.jpg" />
+    <country lang="es">Venezuela</country>
+  </programme>
+  <programme start="20261227100000 -0400" stop="20261227110000 -0400" channel="TELEVEN">
+    <title lang="es">Consentidos estrellas (?)</title>
+    <category lang="es">Infantil</category>
+  </programme>
+  <programme start="20261227110000 -0400" stop="20261227120000 -0400" channel="TELEVEN">
+    <title lang="es">Gente como uno (?)</title>
+    <category lang="es">Cultural</category>
+  </programme>
+  <programme start="20261227120000 -0400" stop="20261227140000 -0400" channel="TELEVEN">
+    <title lang="es">Hotel Transylvania 4 - Transformanía (?)</title>
+    <category lang="es">Animación</category>
+  </programme>
+  <programme start="20261227140000 -0400" stop="20261227161500 -0400" channel="TELEVEN">
+    <title lang="es">Jumanji: El siguiente nivel (?)</title>
+    <category lang="es">Aventura</category>
+  </programme>
+  <programme start="20261227161500 -0400" stop="20261227173000 -0400" channel="TELEVEN">
+    <title lang="es">Antesala (?)</title>
+    <category lang="es">Béisbol</category>
+  </programme>
+  <programme start="20261227173000 -0400" stop="20261227203000 -0400" channel="TELEVEN">
+    <title lang="es">LVBP (?)</title>
+    <category lang="es">Béisbol</category>
+  </programme>
+  <programme start="20261227203000 -0400" stop="20261227210000 -0400" channel="TELEVEN">
+    <title lang="es">Post partido (?)</title>
+    <category lang="es">Béisbol</category>
+  </programme>
+  <programme start="20261227210000 -0400" stop="20261227220000 -0400" channel="TELEVEN">
+    <title lang="es">Show Business (?)</title>
+    <category lang="es">Entretenimientos</category>
+  </programme>
+  <programme start="20261227220000 -0400" stop="20261227230000 -0400" channel="TELEVEN">
+    <title lang="es">Vacílate esto (?)</title>
+    <category lang="es">Periodístico</category>
+  </programme>
+  <programme start="20261227230000 -0400" stop="20261228000000 -0400" channel="TELEVEN">
+    <title lang="es">Amores que engañan (?)</title>
+    <category lang="es">Drama</category>
   </programme>
 </tv>
